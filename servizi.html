@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servizi & Soluzioni - EcoRappTech</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+
+        /* HEADER E NAVBAR STANDARDIZZATI COME IN CHI-SIAMO */
+        header {
+            background-color: #ffffff;
+            border-bottom: 1px solid #e2e8f0;
+            padding: 15px 0;
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-box {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .logo-box img {
+            height: 40px;
+            width: auto;
+        }
+
+        .logo-title {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: #1F3C88;
+        }
+
+        .btn-contattaci {
+            background-color: #00a86b;
+            color: #ffffff;
+            padding: 10px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.95rem;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn-contattaci:hover {
+            background-color: #008f5b;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #1F3C88;
+            color: #ffffff;
+            text-align: center;
+            padding: 25px 20px;
+            margin-top: 60px;
+            font-size: 0.95rem;
+        }
+
+        /* CARD HOVER */
+        .card-interactive {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-interactive:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.1) !important;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER IDENTICO A CHI-SIAMO -->
+    <header style="background-color: #ffffff; border-bottom: 1px solid #e2e8f0; padding: 15px 0;">
+        <div style="max-width: 1200px; margin: 0 auto; padding: 0 20px; display: flex; justify-content: space-between; align-items: center;">
+            <a href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
+                <img src="logo-ecorapptech.png" alt="EcoRappTech" style="height: 40px; width: auto; display: block;">
+                <span style="font-size: 1.4rem; font-weight: 800; color: #1F3C88;">EcoRappTech</span>
+            </a>
+            <a href="contatti.html" style="background-color: #00a86b; color: #ffffff; padding: 10px 24px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 0.95rem;">Contattaci</a>
+        </div>
+    </header>
+
+   <!-- CONTENUTO PRINCIPALE -->
+    <main>
+        <section style="background: #ffffff; padding: 50px 0 70px 0; width: 100%;">
+            <div style="max-width: 1550px; margin: 0 auto; padding: 0 20px;">
+                
+                <!-- HEADER SEZIONE -->
+                <div style="text-align: center; margin-bottom: 50px;">
+                    <span style="background: rgba(0, 168, 107, 0.1); color: #00A86B; padding: 6px 18px; border-radius: 20px; font-size: 0.95rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">
+                        SERVIZI & SOLUZIONI - PROGETTI COMPLESSI
+                    </span>
+                    <h1 style="color: #1F3C88; font-size: 2.4rem; font-weight: 800; margin-top: 15px; margin-bottom: 12px;">
+                        Progetti ad Ampio Spettro per la Transizione Energetica
+                    </h1>
+                    <p style="color: #444444; font-size: 1.15rem; max-width: 900px; margin: 0 auto; line-height: 1.6;">
+                        Un unico interlocutore strategico in grado di coordinare interventi complessi, dalle diagnosi tecniche al project finance, per Privati, Imprese e Pubblica Amministrazione.
+                    </p>
+                </div>
+
+                <!-- 3 CARD PROGETTI COMPLESSI (RESE INTERATTIVE) -->
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 25px; margin-bottom: 40px;">
+                    
+                    <!-- CARD 1 -->
+                    <div class="card-interactive" style="background: linear-gradient(135deg, #f8fafc 0%, #edf2f7 100%); padding: 30px 25px; border-radius: 16px; border: 1px solid #cbd5e1; box-shadow: 0 8px 25px rgba(0,0,0,0.06); border-top: 5px solid #1F3C88; display: flex; flex-direction: column; justify-content: space-between;">
+                        <div>
+                            <h3 style="color: #1F3C88; font-size: 1.3rem; font-weight: 700; margin-top: 0; margin-bottom: 12px;">
+                                Progettazione & Project Finance
+                            </h3>
+                            <p style="color: #555; font-size: 0.98rem; line-height: 1.6; margin: 0 0 20px 0;">
+                                Sviluppo integrato di progetti energetici complessi su scala industriale e pubblica, unendo competenze ingegneristiche, sostenibilità e redditività economico-finanziaria a lungo termine.
+                            </p>
+                        </div>
+                        <div>
+                            <a href="contatti.html" style="color: #2563eb; font-weight: 700; font-size: 0.95rem; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;">
+                                Scopri di più &rarr;
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- CARD 2 -->
+                    <div class="card-interactive" style="background: linear-gradient(135deg, #f8fafc 0%, #edf2f7 100%); padding: 30px 25px; border-radius: 16px; border: 1px solid #cbd5e1; box-shadow: 0 8px 25px rgba(0,0,0,0.06); border-top: 5px solid #00A86B; display: flex; flex-direction: column; justify-content: space-between;">
+                        <div>
+                            <h3 style="color: #1F3C88; font-size: 1.3rem; font-weight: 700; margin-top: 0; margin-bottom: 12px;">
+                                Bandi, PNRR & Finanza Agevolata
+                            </h3>
+                            <p style="color: #555; font-size: 0.98rem; line-height: 1.6; margin: 0 0 20px 0;">
+                                Supporto strategico per l'accesso a incentivi regionali, nazionali ed europei. Accompagniamo Enti e Imprese nella partecipazione a bandi di gara e finanziamenti per la sostenibilità.
+                            </p>
+                        </div>
+                        <div>
+                            <a href="contatti.html" style="color: #2563eb; font-weight: 700; font-size: 0.95rem; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;">
+                                Scopri di più &rarr;
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- CARD 3 -->
+                    <div class="card-interactive" style="background: linear-gradient(135deg, #f8fafc 0%, #edf2f7 100%); padding: 30px 25px; border-radius: 16px; border: 1px solid #cbd5e1; box-shadow: 0 8px 25px rgba(0,0,0,0.06); border-top: 5px solid #1F3C88; display: flex; flex-direction: column; justify-content: space-between;">
+                        <div>
+                            <h3 style="color: #1F3C88; font-size: 1.3rem; font-weight: 700; margin-top: 0; margin-bottom: 12px;">
+                                Comunità Energetiche (CER) & PPP
+                            </h3>
+                            <p style="color: #555; font-size: 0.98rem; line-height: 1.6; margin: 0 0 20px 0;">
+                                Promozione e gestione di Partenariati Pubblico-Privati e Comunità Energetiche Rinnovabili, valorizzando il territorio e garantendo vantaggi condivisi per cittadini ed enti.
+                            </p>
+                        </div>
+                        <div>
+                            <a href="contatti.html" style="color: #2563eb; font-weight: 700; font-size: 0.95rem; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;">
+                                Scopri di più &rarr;
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- 2 CARD: PROGETTI/PARTNERSHIP E ACCORDI TECNOLOGICI (STILE ED ESTETICA UNIFORMATI) -->
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 25px; margin-bottom: 55px;">
+
+                    <!-- CARD A -->
+                    <div class="card-interactive" style="background: linear-gradient(135deg, #f8fafc 0%, #edf2f7 100%); padding: 30px 25px; border-radius: 16px; border: 1px solid #cbd5e1; box-shadow: 0 8px 25px rgba(0,0,0,0.06); border-top: 5px solid #00A86B; display: flex; flex-direction: column; justify-content: space-between;">
+                        <div>
+                            <h3 style="color: #1F3C88; font-size: 1.3rem; font-weight: 700; margin-top: 0; margin-bottom: 12px;">
+                                Progetti e Partnership
+                            </h3>
+                            <p style="color: #555; font-size: 0.98rem; line-height: 1.6; margin: 0 0 20px 0;">
+                                Sviluppo di iniziative complesse e collaborazioni strategiche a valore aggiunto.
+                            </p>
+                        </div>
+                        <div>
+                            <a href="contatti.html" style="color: #2563eb; font-weight: 700; font-size: 0.95rem; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;">
+                                Scopri di più &rarr;
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- CARD B -->
+                    <div class="card-interactive" style="background: linear-gradient(135deg, #f8fafc 0%, #edf2f7 100%); padding: 30px 25px; border-radius: 16px; border: 1px solid #cbd5e1; box-shadow: 0 8px 25px rgba(0,0,0,0.06); border-top: 5px solid #1F3C88; display: flex; flex-direction: column; justify-content: space-between;">
+                        <div>
+                            <h3 style="color: #1F3C88; font-size: 1.3rem; font-weight: 700; margin-top: 0; margin-bottom: 12px;">
+                                Accordi Tecnologici
+                            </h3>
+                            <p style="color: #555; font-size: 0.98rem; line-height: 1.6; margin: 0 0 20px 0;">
+                                Sinergie, integrazione tecnologica e standard operativi con i migliori partner di filiera.
+                            </p>
+                        </div>
+                        <div>
+                            <a href="contatti.html" style="color: #2563eb; font-weight: 700; font-size: 0.95rem; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;">
+                                Scopri di più &rarr;
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- INFOGRAFICA DELLE AREE DI ATTIVITÀ (FULL WIDTH) -->
+                <div style="text-align: center; margin-bottom: 25px;">
+                    <h2 style="color: #1F3C88; font-size: 1.9rem; font-weight: 700; margin: 0 0 10px 0;">
+                        Quadro Integrato delle Aree di Attività
+                    </h2>
+                    <p style="color: #00A86B; font-size: 1.1rem; font-weight: 600; margin: 0;">
+                        Tutte le soluzioni operative e gestionali offerte dall'Ecosistema EcoRappTech.
+                    </p>
+                </div>
+
+                <div class="infografica-card" style="background: linear-gradient(135deg, #f8fafc 0%, #edf2f7 100%); padding: 12px; border-radius: 16px; border: 1px solid #cbd5e1; box-shadow: 0 8px 25px rgba(0,0,0,0.08);">
+                    <img src="Areedi Attività cap.4.png" alt="Aree di Attività EcoRappTech" style="width: 100%; height: auto; border-radius: 10px; display: block; object-fit: contain;">
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+   <!-- FOOTER PULITO -->
+    <footer style="background-color: transparent; color: #64748b; text-align: center; padding: 20px 0 30px 0; margin-top: 15px; font-size: 0.88rem;">
+        <p style="margin: 0;">&copy; 2026 EcoRappTech. Tutti i diritti riservati.</p>
+    </footer>
+
+</body>
+</html>

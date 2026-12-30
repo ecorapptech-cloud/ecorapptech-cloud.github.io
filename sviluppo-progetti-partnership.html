@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sviluppo Progetti, Partnership &amp; Investitori | EcoRappTech</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+            line-height: 1.55;
+        }
+        .header-bar {
+            width: 100%;
+            background: #ffffff;
+            border-bottom: 1px solid #e2e8f0;
+            padding: 15px 4%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .brand-link {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+        .brand-logo {
+            height: 38px;
+            width: auto;
+        }
+        .brand-name {
+            color: #1F3C88;
+            font-weight: 800;
+            font-size: 1.3rem;
+            letter-spacing: -0.5px;
+        }
+        .header-cta {
+            background-color: #1F3C88;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.95rem;
+            padding: 10px 24px;
+            border-radius: 999px;
+            transition: background-color 0.2s ease;
+        }
+        .header-cta:hover {
+            background-color: #162d66;
+        }
+        .main-container {
+            width: 100%;
+            padding: 28px 4%;
+        }
+
+        /* HERO FULL-WIDTH */
+        .hero-box {
+            width: 100%;
+            margin: 0 auto 28px auto;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-top: 5px solid #08a86b;
+            border-radius: 16px;
+            padding: 36px 4%;
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+        }
+        .pill-badge {
+            display: inline-block;
+            background: #dcfce7;
+            color: #166534;
+            font-weight: 700;
+            font-size: 0.8rem;
+            padding: 6px 14px;
+            border-radius: 999px;
+            margin-bottom: 14px;
+            letter-spacing: 0.3px;
+        }
+        .hero-box h1 {
+            color: #1F3C88;
+            font-size: 2.2rem;
+            line-height: 1.15;
+            font-weight: 800;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+        }
+        .hero-subtitle {
+            color: #0891b2;
+            font-size: 1.16rem;
+            font-weight: 700;
+            margin-bottom: 14px;
+        }
+        .hero-text {
+            color: #334155;
+            font-size: 1.04rem;
+            line-height: 1.65;
+            margin-bottom: 16px;
+        }
+        .notice-box {
+            background: #f1f5f9;
+            border-left: 4px solid #08a86b;
+            border-radius: 8px;
+            padding: 14px 18px;
+            font-size: 0.96rem;
+            color: #0f172a;
+        }
+
+        /* 2 MODELLI / STRADE OPERATIVE */
+        .section-title {
+            font-size: 1.55rem;
+            font-weight: 800;
+            color: #1F3C88;
+            margin: 36px 0 18px 0;
+            text-transform: uppercase;
+            letter-spacing: -0.3px;
+        }
+        .models-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+            margin-bottom: 32px;
+        }
+        .model-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 28px;
+            box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .model-card.green-border { border-top: 5px solid #08a86b; }
+        .model-card.blue-border { border-top: 5px solid #1F3C88; }
+        .card-tag {
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+        .tag-green { color: #08a86b; }
+        .tag-blue { color: #1F3C88; }
+        .model-card h2 {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: #0f172a;
+            margin-bottom: 12px;
+            line-height: 1.25;
+        }
+        .model-card p {
+            font-size: 0.96rem;
+            color: #334155;
+            margin-bottom: 16px;
+        }
+        .feature-bullet-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 18px;
+        }
+        .feature-bullet-list li {
+            font-size: 0.92rem;
+            color: #1e293b;
+            padding-left: 18px;
+            position: relative;
+        }
+        .feature-bullet-list li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            font-weight: 800;
+            color: #08a86b;
+        }
+
+        /* GRIGLIA 3 COLONNE ALLINEATE (AMBITI & METODO) */
+        .three-col-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-bottom: 36px;
+            align-items: stretch;
+        }
+        .pillar-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 26px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+        }
+        .pillar-card.teal-top { border-top: 5px solid #0284c7; }
+        .pillar-card.blue-top { border-top: 5px solid #1F3C88; }
+        .pillar-card.navy-top { border-top: 5px solid #0369a1; }
+        .pillar-card h3 {
+            font-size: 1.28rem;
+            font-weight: 800;
+            color: #0f172a;
+            margin-bottom: 12px;
+            line-height: 1.25;
+        }
+        .pillar-card p {
+            font-size: 0.94rem;
+            color: #334155;
+            margin-bottom: 14px;
+        }
+
+        /* SEZIONE VIDEO + BLOCCO CONTATTI */
+        .bottom-feature-box {
+            width: 100%;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 32px 4%;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 36px;
+            align-items: center;
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+            margin-top: 12px;
+        }
+        .feature-video-wrap {
+            width: 100%;
+            border-radius: 14px;
+            overflow: hidden;
+            border: 1px solid #e2e8f0;
+            background: #0f172a;
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+        }
+        .feature-video-wrap video {
+            width: 100%;
+            height: auto;
+            display: block;
+            aspect-ratio: 16 / 9;
+        }
+        .contact-cta-panel {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .contact-cta-panel h3 {
+            font-size: 1.65rem;
+            font-weight: 800;
+            color: #1F3C88;
+            line-height: 1.2;
+        }
+        .contact-cta-panel p {
+            font-size: 1.02rem;
+            color: #334155;
+            line-height: 1.65;
+        }
+        .highlights-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 4px 0;
+        }
+        .highlight-chip {
+            background: #eff6ff;
+            color: #1F3C88;
+            border: 1px solid #bfdbfe;
+            font-size: 0.82rem;
+            font-weight: 700;
+            padding: 5px 10px;
+            border-radius: 999px;
+        }
+        .cta-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 8px;
+        }
+        .btn-primary-b2b {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #08a86b;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 1.02rem;
+            padding: 14px 28px;
+            border-radius: 999px;
+            transition: background-color 0.2s ease, transform 0.15s ease;
+        }
+        .btn-primary-b2b:hover {
+            background-color: #068756;
+            transform: translateY(-1px);
+        }
+        .btn-secondary-back {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #f1f5f9;
+            color: #1e293b;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.96rem;
+            padding: 14px 24px;
+            border-radius: 999px;
+            border: 1px solid #cbd5e1;
+        }
+        .btn-secondary-back:hover {
+            background-color: #e2e8f0;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header-bar">
+        <a href="index.html" class="brand-link">
+            <img src="logo-ecorapptech.png" alt="EcoRappTech Logo" class="brand-logo" onerror="this.style.display='none'">
+            <span class="brand-name">EcoRappTech</span>
+        </a>
+        <a href="contatti.html" class="header-cta">Contattaci</a>
+    </header>
+
+    <main class="main-container">
+
+        <!-- HERO PRINCIPALE -->
+        <section class="hero-box">
+            <span class="pill-badge">SVILUPPO PROGETTI • PARTNERSHIP INDUSTRIALI &amp; CAPITALI INTERNAZIONALI</span>
+            <h1>Sviluppo Progetti, Partnership &amp; Investitori</h1>
+            <p class="hero-subtitle">Dall'analisi preliminare alla strutturazione di operazioni bancabili nei settori Energia, Acqua e Agritech</p>
+            <p class="hero-text">
+                La transizione energetica e ambientale non è solo tecnologia: è una trasformazione economica e industriale che richiede una regia qualificata. EcoRappTech affianca sviluppatori, detentori di brevetti, partner industriali e fondi d'investimento in un percorso strutturato a 360 gradi, trasformando idee e iniziative ad alto potenziale in asset pronti per il mercato o in impianti operativi a lungo termine.
+            </p>
+            <div class="notice-box">
+                <strong>Regia tecnica e industriale integrata:</strong> valutazione preliminare, stima di fattibilità, business plan e strutturazione SPV con il supporto dello Studio di Ingegneria dedicato.
+            </div>
+        </section>
+
+        <!-- DUE STRADE OPERATIVE -->
+        <h2 class="section-title">Dall'Analisi Preliminare alle Due Strade Operative</h2>
+        <section class="models-grid tre-card-grid">
+
+            <!-- STRADA A: PROGETTO ATTO ALLA VENDITA -->
+            <article class="model-card green-border">
+                <div>
+                    <div class="card-tag tag-green">Strada A • Valorizzazione Asset</div>
+                    <h2>Progetto Atto alla Vendita (Ready-to-Build / SPV)</h2>
+                    <p>Ideale per sviluppatori, titolari di brevetti e promotori che desiderano portare un'iniziativa al massimo valore autorizzativo ed economico prima della cessione.</p>
+                    <ul class="feature-bullet-list">
+                        <li><strong>Analisi preliminare e stima di fattibilità:</strong> verifica tecnica, normativa, di mercato e sostenibilità economica</li>
+                        <li><strong>Business plan e modello finanziario:</strong> documentazione strutturata secondo standard istituzionali</li>
+                        <li><strong>Strutturazione veicolo societario (SPV):</strong> organizzazione contrattuale e documentale pronta per la due diligence</li>
+                        <li><strong>Cessione a investitori e operatori:</strong> collegamento diretto con fondi d'investimento e gruppi industriali interessati all'acquisizione</li>
+                        <li><strong>Massimizzazione del valore dell'asset:</strong> riduzione dei rischi tecnici e autorizzativi in fase di sviluppo</li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- STRADA B: SVILUPPO E ATTIVAZIONE -->
+            <article class="model-card blue-border">
+                <div>
+                    <div class="card-tag tag-blue">Strada B • Esecuzione Industriale</div>
+                    <h2>Sviluppo, Realizzazione e Attivazione Operativa</h2>
+                    <p>Ideale per partner industriali e investitori che puntano alla realizzazione completa dell'opera, alla messa in esercizio e ai flussi di cassa ricorrenti.</p>
+                    <ul class="feature-bullet-list">
+                        <li><strong>Coinvolgimento partner industriali e tecnologici:</strong> selezione e coordinamento dei fornitori e dei general contractor</li>
+                        <li><strong>Progettazione esecutiva e direzione lavori:</strong> presidio tecnico completo dallo studio di ingegneria al cantiere</li>
+                        <li><strong>Co-investimento e finanza strutturata:</strong> apertura a fondi d'investimento e capitali internazionali per operazioni bancabili ad alto rendimento</li>
+                        <li><strong>Messa in esercizio e collaudo:</strong> avviamento dell'impianto e integrazione con le reti e i mercati di riferimento</li>
+                        <li><strong>Gestione continua e O&amp;M:</strong> monitoraggio delle performance e ottimizzazione operativa nel tempo</li>
+                    </ul>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- AMBITI E PILASTRI OPERATIVI -->
+        <h2 class="section-title">Ambiti d'Intervento &amp; Struttura Tecnica a 360°</h2>
+        <section class="three-col-grid tre-card-grid">
+
+            <!-- COLONNA 1: POLO CIRCOLARE -->
+            <article class="pillar-card teal-top">
+                <div>
+                    <div class="card-tag tag-blue">Sostenibilità Integrata</div>
+                    <h3>Polo Circolare: Energia, Acqua e Agritech</h3>
+                    <p>Modelli industriali integrati dove la produzione di energia pulita alimenta filiere produttive sostenibili e rigenerative.</p>
+                    <ul class="feature-bullet-list">
+                        <li>Produzione e gestione di energia da fonti rinnovabili</li>
+                        <li>Recupero, trattamento e valorizzazione della risorsa idrica</li>
+                        <li>Soluzioni Agritech e filiere agro-energetiche ad alta efficienza</li>
+                        <li>Sinergia tra infrastrutture energetiche e territorio</li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- COLONNA 2: STUDIO DI INGEGNERIA -->
+            <article class="pillar-card blue-top">
+                <div>
+                    <div class="card-tag tag-green">Il Cuore Tecnico</div>
+                    <h3>Studio di Ingegneria &amp; Bancabilità</h3>
+                    <p>Competenze multidisciplinari per validare ogni progetto sotto il profilo tecnico, normativo ed economico-finanziario.</p>
+                    <ul class="feature-bullet-list">
+                        <li>Studi di fattibilità tecnico-economica e due diligence</li>
+                        <li>Iter autorizzativi, connessioni e conformità normativa</li>
+                        <li>Ingegneria di base ed esecutiva multi-tecnologia</li>
+                        <li>Validazione dei rendimenti e riduzione del rischio operativo</li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- COLONNA 3: RICERCA & INNOVAZIONE -->
+            <article class="pillar-card navy-top">
+                <div>
+                    <div class="card-tag tag-blue">Sviluppo Futuro</div>
+                    <h3>Idee, Brevetti &amp; Nuove Tecnologie</h3>
+                    <p>Un ecosistema aperto per valutare, proteggere e portare su scala industriale soluzioni innovative e proprietà intellettuale.</p>
+                    <ul class="feature-bullet-list">
+                        <li>Valutazione di idee progettuali e brevetti da industrializzare</li>
+                        <li>Prototipazione, test sul campo e validazione commerciale</li>
+                        <li>Alleanze strategiche con aziende, startup e centri di ricerca</li>
+                        <li>Scalabilità su mercati nazionali ed europei</li>
+                    </ul>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- VIDEO PRESENTAZIONE A SINISTRA + CONTATTI A DESTRA -->
+        <section class="bottom-feature-box">
+            <div class="feature-video-wrap">
+                <video controls preload="metadata" poster="logo-ecorapptech.jpg">
+                    <source src="video-progetti-partnership.mp4" type="video/mp4">
+                    Il tuo browser non supporta la riproduzione video HTML5.
+                </video>
+            </div>
+
+            <div class="contact-cta-panel">
+                <span class="pill-badge" style="align-self: flex-start; margin-bottom: 0;">PRESENTAZIONE ISTITUZIONALE VIDEO</span>
+                <h3>Progetti &amp; Partnership</h3>
+                <p>
+                    Hai un'idea, un brevetto o un'iniziativa da realizzare? Vuoi essere un nostro partner industriale o siete un fondo d'investimento per strutturare operazioni bancabili ad alto rendimento? Guarda il video di presentazione e contattaci per avviare una valutazione riservata con il team <strong>EcoRappTech</strong>.
+                </p>
+                <div class="highlights-row" style="gap: 8px;">
+                    <span class="highlight-chip" style="padding: 5px 10px; font-size: 0.82rem;">Idee &amp; Brevetti</span>
+                    <span class="highlight-chip" style="padding: 5px 10px; font-size: 0.82rem;">Partner Industriali</span>
+                    <span class="highlight-chip" style="padding: 5px 10px; font-size: 0.82rem;">Fondi d'Investimento</span>
+                    <span class="highlight-chip" style="padding: 5px 10px; font-size: 0.82rem;">Energia · Acqua · Agritech</span>
+                </div>
+                <div class="cta-actions">
+                    <a href="contatti.html" class="btn-primary-b2b">Proponi un Progetto o Partnership &rarr;</a>
+                    <a href="index.html" class="btn-secondary-back">&larr; Torna ai Servizi</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER FULL-WIDTH -->
+    <footer style="width: 100%; background: #1F3C88; color: #94a3b8; text-align: center; padding: 25px 4%; margin-top: 60px; font-size: 0.9rem; border-top: 1px solid rgba(255,255,255,0.1);">
+        <p>https://ecorapptech-cloud.github.io &nbsp;|&nbsp; &copy; 2026 EcoRappTech - Tutti i diritti riservati</p>
+    </footer>
+
+    <style>
+        @media (max-width: 1100px) {
+            .tre-card-grid {
+                grid-template-columns: 1fr !important;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .bottom-feature-box {
+                grid-template-columns: 1fr !important;
+            }
+        }
+
+        @media (max-width: 600px) {
+            html, body {
+                max-width: 100% !important;
+                overflow-x: hidden !important;
+            }
+
+            header {
+                padding: 10px 8px !important;
+                gap: 6px !important;
+            }
+
+            header a, header button {
+                padding: 6px 8px !important;
+                font-size: 0.78rem !important;
+                white-space: nowrap !important;
+            }
+
+            main {
+                padding: 12px 8px !important;
+            }
+
+            main > section,
+            main > div,
+            main div[style*="grid-template-columns"],
+            main section[style*="grid-template-columns"] {
+                grid-template-columns: 1fr !important;
+                gap: 14px !important;
+                margin-bottom: 20px !important;
+                padding: 20px 14px !important;
+            }
+
+            h1 {
+                font-size: 1.45rem !important;
+            }
+
+            h1, h2, h3, p, span, div, li {
+                max-width: 100% !important;
+                overflow-wrap: break-word !important;
+            }
+
+            img, video {
+                max-width: 100% !important;
+                width: 100% !important;
+                height: auto !important;
+            }
+
+            .brand-logo {
+                width: auto !important;
+                max-height: 30px !important;
+            }
+
+            .btn-primary-b2b,
+            .btn-secondary-back {
+                width: 100% !important;
+                text-align: center !important;
+            }
+        }
+    </style>
+
+</body>
+</html>
