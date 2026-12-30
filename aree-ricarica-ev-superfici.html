@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aree Ricarica EV &amp; Superfici — Rendita Spazi | EcoRappTech</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+            line-height: 1.55;
+        }
+        .header-bar {
+            width: 100%;
+            background: #ffffff;
+            border-bottom: 1px solid #e2e8f0;
+            padding: 15px 4%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .brand-link {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+        .brand-logo {
+            height: 38px;
+            width: auto;
+        }
+        .brand-name {
+            color: #1F3C88;
+            font-weight: 800;
+            font-size: 1.3rem;
+            letter-spacing: -0.5px;
+        }
+        .header-cta {
+            background-color: #1F3C88;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.95rem;
+            padding: 10px 24px;
+            border-radius: 999px;
+            transition: background-color 0.2s ease;
+        }
+        .header-cta:hover {
+            background-color: #162d66;
+        }
+        .main-container {
+            width: 100%;
+            padding: 28px 4%;
+        }
+        /* HERO FULL-WIDTH */
+        .hero-box {
+            width: 100%;
+            margin: 0 auto 28px auto;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-top: 5px solid #08a86b;
+            border-radius: 16px;
+            padding: 36px 4%;
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+        }
+        .pill-badge {
+            display: inline-block;
+            background: #dcfce7;
+            color: #166534;
+            font-weight: 700;
+            font-size: 0.8rem;
+            padding: 6px 14px;
+            border-radius: 999px;
+            margin-bottom: 14px;
+            letter-spacing: 0.3px;
+        }
+        .hero-box h1 {
+            color: #1F3C88;
+            font-size: 2.2rem;
+            line-height: 1.15;
+            font-weight: 800;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+        }
+        .hero-subtitle {
+            color: #0891b2;
+            font-size: 1.16rem;
+            font-weight: 700;
+            margin-bottom: 14px;
+        }
+        .hero-text {
+            color: #334155;
+            font-size: 1.04rem;
+            line-height: 1.65;
+            margin-bottom: 16px;
+        }
+        .notice-box {
+            background: #f1f5f9;
+            border-left: 4px solid #08a86b;
+            border-radius: 8px;
+            padding: 14px 18px;
+            font-size: 0.96rem;
+            color: #0f172a;
+        }
+
+        /* 2 MODELLI DI COLLABORAZIONE */
+        .section-title {
+            font-size: 1.55rem;
+            font-weight: 800;
+            color: #1F3C88;
+            margin: 36px 0 18px 0;
+            text-transform: uppercase;
+            letter-spacing: -0.3px;
+        }
+        .models-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+            margin-bottom: 32px;
+        }
+        .model-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 28px;
+            box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .model-card.green-border { border-top: 5px solid #08a86b; }
+        .model-card.blue-border { border-top: 5px solid #1F3C88; }
+        .card-tag {
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+        .tag-green { color: #08a86b; }
+        .tag-blue { color: #1F3C88; }
+        .model-card h2 {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: #0f172a;
+            margin-bottom: 12px;
+            line-height: 1.25;
+        }
+        .model-card p {
+            font-size: 0.96rem;
+            color: #334155;
+            margin-bottom: 16px;
+        }
+        .feature-bullet-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 18px;
+        }
+        .feature-bullet-list li {
+            font-size: 0.92rem;
+            color: #1e293b;
+            padding-left: 18px;
+            position: relative;
+        }
+        .feature-bullet-list li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            font-weight: 800;
+            color: #08a86b;
+        }
+
+        /* GRIGLIA 3 COLONNE ALLINEATE (HARDWARE E SERVIZIO) */
+        .three-col-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-bottom: 36px;
+            align-items: stretch;
+        }
+        .pillar-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 26px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+        }
+        .pillar-card.teal-top { border-top: 5px solid #0284c7; }
+        .pillar-card.blue-top { border-top: 5px solid #1F3C88; }
+        .pillar-card.navy-top { border-top: 5px solid #0369a1; }
+        .pillar-card h3 {
+            font-size: 1.28rem;
+            font-weight: 800;
+            color: #0f172a;
+            margin-bottom: 12px;
+            line-height: 1.25;
+        }
+        .pillar-card p {
+            font-size: 0.94rem;
+            color: #334155;
+            margin-bottom: 14px;
+        }
+
+        /* SEZIONE IMMAGINE + BLOCCO CONTATTI */
+        .bottom-feature-box {
+            width: 100%;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 32px 4%;
+            display: grid;
+            grid-template-columns: 1.1fr 1fr;
+            gap: 36px;
+            align-items: center;
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+            margin-top: 12px;
+        }
+        .feature-image-wrap {
+            width: 100%;
+            border-radius: 14px;
+            overflow: hidden;
+            border: 1px solid #e2e8f0;
+            background: #f8fafc;
+        }
+        .feature-image-wrap img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .contact-cta-panel {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .contact-cta-panel h3 {
+            font-size: 1.65rem;
+            font-weight: 800;
+            color: #1F3C88;
+            line-height: 1.2;
+        }
+        .contact-cta-panel p {
+            font-size: 1.02rem;
+            color: #334155;
+            line-height: 1.65;
+        }
+        .highlights-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 4px 0;
+        }
+        .highlight-chip {
+            background: #eff6ff;
+            color: #1F3C88;
+            border: 1px solid #bfdbfe;
+            font-size: 0.82rem;
+            font-weight: 700;
+            padding: 5px 10px;
+            border-radius: 999px;
+        }
+        .cta-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 8px;
+        }
+        .btn-primary-b2b {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #08a86b;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 1.02rem;
+            padding: 14px 28px;
+            border-radius: 999px;
+            transition: background-color 0.2s ease, transform 0.15s ease;
+        }
+        .btn-primary-b2b:hover {
+            background-color: #068756;
+            transform: translateY(-1px);
+        }
+        .btn-secondary-back {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #f1f5f9;
+            color: #1e293b;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.96rem;
+            padding: 14px 24px;
+            border-radius: 999px;
+            border: 1px solid #cbd5e1;
+        }
+        .btn-secondary-back:hover {
+            background-color: #e2e8f0;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header-bar">
+        <a href="index.html" class="brand-link">
+            <img src="logo-ecorapptech.png" alt="EcoRappTech Logo" class="brand-logo" onerror="this.style.display='none'">
+            <span class="brand-name">EcoRappTech</span>
+        </a>
+        <a href="contatti.html" class="header-cta">Contattaci</a>
+    </header>
+
+    <main class="main-container">
+
+        <!-- HERO PRINCIPALE -->
+        <section class="hero-box">
+            <span class="pill-badge">RENDITA SPAZI • VALORIZZAZIONE SUPERFICI &amp; RICARICA EV</span>
+            <h1>Aree Ricarica EV &amp; Superfici</h1>
+            <p class="hero-subtitle">Metti a rendita stalli, parcheggi o aree disponibili con soluzioni di ricarica per veicoli elettrici</p>
+            <p class="hero-text">
+                EcoRappTech supporta proprietari di aree, aziende, attività commerciali, strutture ricettive ed enti nella valorizzazione di spazi esterni, parcheggi e stalli. Attraverso due formule flessibili, trasformiamo le superfici disponibili in hub di ricarica EV moderni, generando una rendita economica o dotando la struttura di un servizio con infrastrutture gestite chiavi in mano.
+            </p>
+            <div class="notice-box">
+                <strong>Servizio completo B2B:</strong> dalla valutazione preventiva della superficie all'allaccio, installazione, gestione del software e assistenza h24/7, senza complicazioni burocratiche.
+            </div>
+        </section>
+
+        <!-- DUE FORMULE DI COLLABORAZIONE -->
+        <h2 class="section-title">Formule di Collaborazione e Valorizzazione</h2>
+        <section class="models-grid tre-card-grid">
+
+            <!-- FORMULA 1: CANONE DI AFFITTO -->
+            <article class="model-card green-border">
+                <div>
+                    <div class="card-tag tag-green">Formula A • Rendita Spazi</div>
+                    <h2>Canone d'Affitto Posti Auto &amp; Aree</h2>
+                    <p>Ideale per proprietari di terreni, parcheggi privati o commerciali, hotel e strutture che desiderano monetizzare spazi senza investimenti.</p>
+                    <ul class="feature-bullet-list">
+                        <li><strong>Canone di affitto periodico:</strong> remunerazione pattuita per l'occupazione degli stalli e delle superfici dedicate</li>
+                        <li><strong>Zero investimento (CAPEX zero):</strong> infrastruttura, allacciamento e installazione a carico del partner operatore</li>
+                        <li><strong>Nessun costo operativo:</strong> gestione, manutenzione ordinaria e straordinaria a carico del gestore</li>
+                        <li><strong>Valorizzazione dell'immobile:</strong> trasformazione di aree inutilizzate in moderni stalli EV</li>
+                        <li><strong>Attrazione clienti:</strong> maggiore afflusso di utenti EV presso la struttura</li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- FORMULA 2: VENDITA / LEASING CON RICAVI -->
+            <article class="model-card blue-border">
+                <div>
+                    <div class="card-tag tag-blue">Formula B • Gestione Proprietaria</div>
+                    <h2>Infrastruttura in Struttura (Vendita o Leasing)</h2>
+                    <p>Ideale per attività, aziende e retail che vogliono possedere o locare l'impianto incassando i ricavi delle ricariche.</p>
+                    <ul class="feature-bullet-list">
+                        <li><strong>Acquisto diretto o Leasing operativo:</strong> canone mensile deducibile (da 24 a 84 mesi)</li>
+                        <li><strong>Incasso dei ricavi da ricarica:</strong> tariffa decisa dalla proprietà, con ricavi riversati interamente alla struttura</li>
+                        <li><strong>Doppio uso flessibile:</strong> ricarica gratuita per veicoli aziendali / ospiti e a pagamento per il pubblico</li>
+                        <li><strong>Monitoraggio &amp; Manutenzione:</strong> canone di gestione omnicomprensivo con supporto h24/7</li>
+                        <li><strong>Zero burocrazia:</strong> adempimenti di legge, pratiche e reportistica gestiti centralmente</li>
+                    </ul>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- HARDWARE & TECNOLOGIE -->
+        <h2 class="section-title">Hardware, Software &amp; Standard Installativi</h2>
+        <section class="three-col-grid tre-card-grid">
+
+            <!-- COLONNA 1: RICARICA AC -->
+            <article class="pillar-card teal-top">
+                <div>
+                    <div class="card-tag tag-blue">Soste medie e lunghe</div>
+                    <h3>Stazioni AC Quick (fino a 22 kW)</h3>
+                    <p>Soluzioni ideali per hotel, ristoranti, centri commerciali, uffici e parcheggi di interscambio.</p>
+                    <ul class="feature-bullet-list">
+                        <li>Wallbox e stazioni a doppia presa fino a 22 kW</li>
+                        <li>Installazione a parete o su palo di sostegno</li>
+                        <li>Lettore RFID integrato e indicazione di stato</li>
+                        <li>Load management dinamico intelligente</li>
+                        <li>Gestione per soste di media e lunga durata</li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- COLONNA 2: RICARICA DC FAST / ULTRAFAST -->
+            <article class="pillar-card blue-top">
+                <div>
+                    <div class="card-tag tag-green">Soste veloci e viabilità</div>
+                    <h3>Stazioni DC Fast &amp; Ultra (50–400 kW)</h3>
+                    <p>Per stazioni di servizio, hub commerciali, snodi stradali e aree ad alto transito.</p>
+                    <ul class="feature-bullet-list">
+                        <li>Stazioni DC fast e ultrafast fino a 400 kW</li>
+                        <li>Fino a 3 cavi con standard CCS Combo 2, CHAdeMO e Type2</li>
+                        <li>Display touch a colori antivandalo da 15" e 10"</li>
+                        <li>Lettore RFID integrato e gestione load management</li>
+                        <li>Ideali per soste di breve e media durata</li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- COLONNA 3: SOFTWARE & SEGNALETICA -->
+            <article class="pillar-card navy-top">
+                <div>
+                    <div class="card-tag tag-blue">Gestione ed esperienza utente</div>
+                    <h3>Software, App &amp; Segnaletica</h3>
+                    <p>Piattaforma di controllo in tempo reale e visibilità garantita sui principali circuiti.</p>
+                    <ul class="feature-bullet-list">
+                        <li>Portale web per monitoraggio, ricavi, flotte e multi-utente</li>
+                        <li>Visibilità su app e reti interoperabili in Italia ed Europa</li>
+                        <li>Assistenza multilingua h24/7 per gli utenti finali</li>
+                        <li>Accesso e pagamento via app, RFID, QR code e POS</li>
+                        <li>Segnaletica verticale, orizzontale e accessibilità dedicata</li>
+                    </ul>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- IMMAGINE A SINISTRA + CONTATTI A DESTRA -->
+        <section class="bottom-feature-box">
+            <div class="feature-image-wrap">
+                <img src="aree-ricarica-ev.jpg" alt="Area parcheggio commerciale con infrastrutture di ricarica EV installate">
+            </div>
+
+            <div class="contact-cta-panel">
+                <span class="pill-badge" style="align-self: flex-start; margin-bottom: 0;">VALUTAZIONE GRATUITA AREE</span>
+                <h3>Hai un'area o parcheggio da mettere a rendita?</h3>
+                <p>
+                    Contatta il team di <strong>EcoRappTech</strong> per richiedere un sopralluogo tecnico e uno studio di fattibilità. Valuteremo la disponibilità di potenza, l'idoneità dello spazio e ti proporremo la soluzione di rendita o gestione più adatta alla tua proprietà.
+                </p>
+                <div class="highlights-row" style="gap: 8px;">
+                    <span class="highlight-chip" style="padding: 5px 10px; font-size: 0.82rem;">Canone Affitto Stalli</span>
+                    <span class="highlight-chip" style="padding: 5px 10px; font-size: 0.82rem;">CAPEX Zero</span>
+                    <span class="highlight-chip" style="padding: 5px 10px; font-size: 0.82rem;">AC fino 22 kW · DC 400 kW</span>
+                    <span class="highlight-chip" style="padding: 5px 10px; font-size: 0.82rem;">Roaming Europeo</span>
+                </div>
+                <div class="cta-actions">
+                    <a href="contatti.html" class="btn-primary-b2b">Richiedi Studio di Fattibilità &rarr;</a>
+                    <a href="index.html" class="btn-secondary-back">&larr; Torna ai Servizi</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER FULL-WIDTH -->
+    <footer style="width: 100%; background: #1F3C88; color: #94a3b8; text-align: center; padding: 25px 4%; margin-top: 60px; font-size: 0.9rem; border-top: 1px solid rgba(255,255,255,0.1);">
+        <p>https://ecorapptech-cloud.github.io &nbsp;|&nbsp; &copy; 2026 EcoRappTech - Tutti i diritti riservati</p>
+    </footer>
+
+    <style>
+        @media (max-width: 1100px) {
+            .tre-card-grid {
+                grid-template-columns: 1fr !important;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .bottom-feature-box {
+                grid-template-columns: 1fr !important;
+            }
+        }
+
+        @media (max-width: 600px) {
+            html, body {
+                max-width: 100% !important;
+                overflow-x: hidden !important;
+            }
+
+            header {
+                padding: 10px 8px !important;
+                gap: 6px !important;
+            }
+
+            header a, header button {
+                padding: 6px 8px !important;
+                font-size: 0.78rem !important;
+                white-space: nowrap !important;
+            }
+
+            main {
+                padding: 12px 8px !important;
+            }
+
+            main > section,
+            main > div,
+            main div[style*="grid-template-columns"],
+            main section[style*="grid-template-columns"] {
+                grid-template-columns: 1fr !important;
+                gap: 14px !important;
+                margin-bottom: 20px !important;
+                padding: 20px 14px !important;
+            }
+
+            h1 {
+                font-size: 1.45rem !important;
+            }
+
+            h1, h2, h3, p, span, div, li {
+                max-width: 100% !important;
+                overflow-wrap: break-word !important;
+            }
+
+            img {
+                max-width: 100% !important;
+                width: 100% !important;
+                height: auto !important;
+            }
+
+            .brand-logo {
+                width: auto !important;
+                max-height: 30px !important;
+            }
+
+            .btn-primary-b2b,
+            .btn-secondary-back {
+                width: 100% !important;
+                text-align: center !important;
+            }
+        }
+    </style>
+
+</body>
+</html>

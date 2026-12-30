@@ -1,0 +1,127 @@
+<!-- STILI CSS DEDICATI AGLI EFFETTI HOVER SULLE CARD INFOGRAFICHE -->
+<style>
+    .infografica-card {
+        transition: all 0.35s cubic-bezier(0.165, 0.84, 0.44, 1) !important;
+        cursor: pointer;
+    }
+    .infografica-card:hover {
+        transform: translateY(-10px) scale(1.01) !important;
+        box-shadow: 0 20px 40px rgba(31, 60, 136, 0.18), 0 0 15px rgba(0, 168, 107, 0.15) !important;
+        border-color: #00a86b !important;
+    }
+</style>
+
+<!-- CHI SIAMO - PRESENTAZIONE ISTITUZIONALE, FILOSOFIA ED ECOSISTEMA -->
+<section style="background: #ffffff; color: #1e293b; padding: 30px 20px 60px 20px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+    <div style="max-width: 1200px; margin: 0 auto;">
+        
+        <!-- HEADER / BARRA SUPERIORE CON LOGO E CTA -->
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px; padding-bottom: 15px; border-bottom: 2px solid #f1f5f9;">
+            <a href="index.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+                <img src="logo-ecorapptech.png" alt="EcoRappTech Logo" style="height: 42px; width: auto;" onerror="this.style.display='none';">
+                <span style="color: #1F3C88; font-weight: 800; font-size: 1.2rem; letter-spacing: -0.5px;">EcoRappTech</span>
+            </a>
+            <a href="contatti.html" style="background-color: #00a86b; color: #ffffff; text-decoration: none; font-weight: 700; font-size: 0.95rem; padding: 10px 22px; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,168,107,0.25); transition: all 0.2s;">
+                Contattaci
+            </a>
+        </div>
+
+        <!-- 1. TESTO UFFICIALE INTEGRALE DAL BUSINESS PLAN -->
+        <div style="max-width: 900px; margin: 0 auto 60px auto; text-align: center;">
+            <span style="background-color: rgba(0, 168, 107, 0.1); color: #00a86b; font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; padding: 6px 16px; border-radius: 20px; border: 1px solid rgba(0, 168, 107, 0.3);">
+                Chi Siamo – Unico Interlocutore Strategico
+            </span>
+            
+            <h1 style="color: #1F3C88; font-size: 2.5rem; font-weight: 800; margin-top: 20px; margin-bottom: 25px; line-height: 1.3;">
+                Soluzioni Integrate per la Transizione Energetica
+            </h1>
+
+            <p style="font-size: 1.15rem; line-height: 1.8; color: #334155; text-align: justify; margin-bottom: 20px;">
+                <strong>EcoRappTech</strong> nasce con l'obiettivo di accompagnare <strong>Privati, Imprese, Pubbliche Amministrazioni e organizzazioni del Terzo Settore</strong> nel percorso della transizione energetica.
+            </p>
+
+            <p style="font-size: 1.15rem; line-height: 1.8; color: #334155; text-align: justify; margin-bottom: 20px;">
+                Il progetto si fonda sulla convinzione che la transizione energetica non possa essere affrontata attraverso un singolo servizio, ma richieda un <strong>approccio integrato</strong> capace di unire competenze tecniche, consulenziali, progettuali e gestionali.
+            </p>
+
+            <p style="font-size: 1.15rem; line-height: 1.8; color: #334155; text-align: justify; margin-bottom: 25px;">
+                Per questo motivo EcoRappTech si propone come <strong>interlocutore unico</strong>, coordinando professionalità e partner specializzati per offrire soluzioni complete, dalla fase di analisi fino alla gestione dei progetti.
+            </p>
+
+            <div style="background-color: #f8fafc; padding: 22px 28px; border-left: 5px solid #1F3C88; border-radius: 6px; text-align: left; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
+                <p style="font-size: 1.08rem; line-height: 1.7; color: #334155; margin: 0;">
+                    L'azienda sviluppa la propria attività nei settori dell'energia, degli impianti, dell'efficienza energetica, delle Comunità Energetiche Rinnovabili, dei servizi ESCo, dello studio di ingegneria, della sicurezza energetica e dell'Energy Management, con l'obiettivo di creare valore economico, ambientale e sociale.
+                </p>
+            </div>
+        </div>
+
+        <!-- 2. PRIMA INFOGRAFICA: LA FILOSOFIA DI ECORAPPTECH -->
+        <div id="filosofia-metodo" style="margin-top: 50px; text-align: center;">
+            <div class="infografica-card" style="background: linear-gradient(135deg, #f8fafc 0%, #edf2f7 100%); padding: 35px 25px; border-radius: 16px; border: 1px solid #cbd5e1; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+                <h2 style="color: #1F3C88; font-size: 1.8rem; font-weight: 700; margin-bottom: 8px;">
+                    La Filosofia di EcoRappTech
+                </h2>
+                <p style="color: #00a86b; font-size: 1.05rem; font-weight: 600; margin-bottom: 25px;">
+                    Ogni progetto energetico deve essere sviluppato mettendo al centro il cliente e creando valore nel lungo periodo.
+                </p>
+
+                <div style="max-width: 1050px; margin: 0 auto; overflow: hidden; border-radius: 12px; box-shadow: 0 8px 25px rgba(0,0,0,0.12);">
+                    <img src="filosofia-ecorapptech.png" alt="La Filosofia di EcoRappTech - Cliente al Centro e Valori" style="width: 100%; height: auto; display: block;">
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. SECONDA INFOGRAFICA: L'ECOSISTEMA INTEGRATO -->
+        <div id="ecosistema" style="margin-top: 60px; text-align: center;">
+            <div class="infografica-card" style="background: linear-gradient(135deg, #f8fafc 0%, #edf2f7 100%); padding: 35px 25px; border-radius: 16px; border: 1px solid #cbd5e1; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+                <h2 style="color: #1F3C88; font-size: 1.8rem; font-weight: 700; margin-bottom: 8px;">
+                    L'Ecosistema EcoRappTech
+                </h2>
+                <p style="color: #00a86b; font-size: 1.05rem; font-weight: 600; margin-bottom: 25px;">
+                    Un ecosistema integrato di competenze, partner e tecnologie per offrire soluzioni complete e sostenibili.
+                </p>
+
+                <div style="max-width: 1050px; margin: 0 auto; overflow: hidden; border-radius: 12px; box-shadow: 0 8px 25px rgba(0,0,0,0.12);">
+                    <img src="ecosistema-ecorapptech.png" alt="Ecosistema EcoRappTech - Competenze, Servizi e Rete Partner" style="width: 100%; height: auto; display: block;">
+                </div>
+            </div>
+        </div>
+  </section>
+
+        <!-- 4. NUOVA SEZIONE DEDICATA A LARGHEZZA MAGGIORE (+30% INGRANDITA) -->
+    <section style="background: #ffffff; padding: 40px 0 60px 0; width: 100%;">
+        <div style="max-width: 1600px; margin: 0 auto; padding: 0 20px;">
+            
+            <div style="text-align: center; margin-bottom: 30px;">
+                <h2 style="color: #1F3C88; font-size: 2rem; font-weight: 700; margin: 0 0 10px 0;">
+                    Valori, Vision e Mission
+                </h2>
+                <p style="color: #00A86B; font-size: 1.15rem; font-weight: 600; margin: 0;">
+                    Il modello strategico e l'impegno istituzionale di EcoRappTech.
+                </p>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(550px, 1fr)); gap: 25px; align-items: stretch; width: 100%;">
+                
+                <!-- METÀ SINISTRA: LA FILOSOFIA DI ECORAPPTECH -->
+                <div class="infografica-card" style="background: linear-gradient(135deg, #f8fafc 0%, #edf2f7 100%); padding: 10px; border-radius: 16px; border: 1px solid #cbd5e1; box-shadow: 0 8px 25px rgba(0,0,0,0.08); display: flex; align-items: center; justify-content: center;">
+                    <img src="Posizionamento Cap.8.png" alt="La Filosofia di EcoRappTech" style="width: 100%; height: auto; border-radius: 10px; display: block; object-fit: contain;">
+                </div>
+
+                <!-- METÀ DESTRA: VISION E MISSION -->
+                <div class="infografica-card" style="background: linear-gradient(135deg, #f8fafc 0%, #edf2f7 100%); padding: 10px; border-radius: 16px; border: 1px solid #cbd5e1; box-shadow: 0 8px 25px rgba(0,0,0,0.08); display: flex; align-items: center; justify-content: center;">
+                    <img src="VISION E MISSION.png" alt="EcoRappTech Vision e Mission" style="width: 100%; height: auto; border-radius: 10px; display: block; object-fit: contain;">
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+     <!-- FOOTER PULITO -->
+    <footer style="background-color: transparent; color: #64748b; text-align: center; padding: 20px 0 30px 0; margin-top: 15px; font-size: 0.88rem;">
+        <p style="margin: 0;">&copy; 2026 EcoRappTech. Tutti i diritti riservati.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accumulatori, Inverter &amp; Ricarica EV — Canale B2B | EcoRappTech</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+            line-height: 1.55;
+        }
+        .header-bar {
+            width: 100%;
+            background: #ffffff;
+            border-bottom: 1px solid #e2e8f0;
+            padding: 15px 4%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .brand-link {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+        .brand-logo {
+            height: 38px;
+            width: auto;
+        }
+        .brand-name {
+            color: #1F3C88;
+            font-weight: 800;
+            font-size: 1.3rem;
+            letter-spacing: -0.5px;
+        }
+        .header-cta {
+            background-color: #1F3C88;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.95rem;
+            padding: 10px 24px;
+            border-radius: 999px;
+            transition: background-color 0.2s ease;
+        }
+        .header-cta:hover {
+            background-color: #162d66;
+        }
+        .main-container {
+            width: 100%;
+            padding: 28px 4%;
+        }
+        /* HERO FULL-WIDTH B2B */
+        .hero-box {
+            width: 100%;
+            margin: 0 auto 28px auto;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-top: 5px solid #1F3C88;
+            border-radius: 16px;
+            padding: 36px 4%;
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+        }
+        .pill-badge {
+            display: inline-block;
+            background: #dbeafe;
+            color: #1F3C88;
+            font-weight: 700;
+            font-size: 0.8rem;
+            padding: 6px 14px;
+            border-radius: 999px;
+            margin-bottom: 14px;
+            letter-spacing: 0.3px;
+        }
+        .hero-box h1 {
+            color: #1F3C88;
+            font-size: 2.2rem;
+            line-height: 1.15;
+            font-weight: 800;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+        }
+        .hero-subtitle {
+            color: #0891b2;
+            font-size: 1.16rem;
+            font-weight: 700;
+            margin-bottom: 14px;
+        }
+        .hero-text {
+            color: #334155;
+            font-size: 1.04rem;
+            line-height: 1.65;
+            margin-bottom: 16px;
+        }
+        .b2b-notice {
+            background: #f1f5f9;
+            border-left: 4px solid #1F3C88;
+            border-radius: 8px;
+            padding: 14px 18px;
+            font-size: 0.96rem;
+            color: #0f172a;
+        }
+        /* GRIGLIA 3 COLONNE ALLINEATE */
+        .three-col-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-bottom: 32px;
+            align-items: stretch;
+        }
+        .pillar-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 28px 26px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+        }
+        .pillar-card.blue-top {
+            border-top: 5px solid #1F3C88;
+        }
+        .pillar-card.green-top {
+            border-top: 5px solid #08a86b;
+        }
+        .pillar-card.teal-top {
+            border-top: 5px solid #0284c7;
+        }
+        .card-kicker {
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+        .kicker-blue { color: #1F3C88; }
+        .kicker-green { color: #08a86b; }
+        .kicker-teal { color: #0284c7; }
+        .pillar-card h2 {
+            font-size: 1.32rem;
+            font-weight: 800;
+            color: #0f172a;
+            margin-bottom: 12px;
+            line-height: 1.25;
+        }
+        .pillar-card p {
+            font-size: 0.96rem;
+            color: #334155;
+            margin-bottom: 14px;
+        }
+        .spec-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+            margin-top: 6px;
+        }
+        .spec-list li {
+            font-size: 0.92rem;
+            color: #1e293b;
+            padding-left: 18px;
+            position: relative;
+        }
+        .spec-list li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            font-weight: 800;
+            color: #08a86b;
+        }
+        /* SEZIONE SOTTO LE 3 CARD: IMMAGINE A SINISTRA + BLOCCO CONTATTI/CTA A DESTRA */
+        .bottom-feature-box {
+            width: 100%;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 32px 4%;
+            display: grid;
+            grid-template-columns: 1fr 1.15fr;
+            gap: 36px;
+            align-items: center;
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+        }
+        .rack-image-wrap {
+            width: 100%;
+            border-radius: 14px;
+            overflow: hidden;
+            border: 1px solid #e2e8f0;
+            background: #f8fafc;
+        }
+        .rack-image-wrap img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .contact-cta-panel {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .contact-cta-panel h3 {
+            font-size: 1.65rem;
+            font-weight: 800;
+            color: #1F3C88;
+            line-height: 1.2;
+        }
+        .contact-cta-panel p {
+            font-size: 1.02rem;
+            color: #334155;
+            line-height: 1.65;
+        }
+        .highlights-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 4px 0;
+        }
+        .highlight-chip {
+            background: #eff6ff;
+            color: #1F3C88;
+            border: 1px solid #bfdbfe;
+            font-size: 0.85rem;
+            font-weight: 700;
+            padding: 6px 12px;
+            border-radius: 999px;
+        }
+        .cta-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 8px;
+        }
+        .btn-primary-b2b {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #1F3C88;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 1.02rem;
+            padding: 14px 28px;
+            border-radius: 999px;
+            transition: background-color 0.2s ease, transform 0.15s ease;
+        }
+        .btn-primary-b2b:hover {
+            background-color: #162d66;
+            transform: translateY(-1px);
+        }
+        .btn-secondary-back {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #f1f5f9;
+            color: #1e293b;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.96rem;
+            padding: 14px 24px;
+            border-radius: 999px;
+            border: 1px solid #cbd5e1;
+        }
+        .btn-secondary-back:hover {
+            background-color: #e2e8f0;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header-bar">
+        <a href="index.html" class="brand-link">
+            <img src="logo-ecorapptech.png" alt="EcoRappTech Logo" class="brand-logo" onerror="this.style.display='none'">
+            <span class="brand-name">EcoRappTech</span>
+        </a>
+        <a href="contatti.html" class="header-cta">Contattaci</a>
+    </header>
+
+    <main class="main-container">
+
+        <!-- HERO B2B RISERVATO A RIVENDITORI E INSTALLATORI -->
+        <section class="hero-box">
+            <span class="pill-badge">CANALE B2B • SOLO RIVENDITORI &amp; INSTALLATORI</span>
+            <h1>Accumulatori, Inverter &amp; Ricarica EV All-in-One</h1>
+            <p class="hero-subtitle">Architettura modulare a rack con modulo inverter integrato, batterie impilabili LFP e colonnine EV</p>
+            <p class="hero-text">
+                EcoRappTech opera come <strong>rappresentanza commerciale dedicata esclusivamente a rivenditori e installatori qualificati</strong> per la fornitura di sistemi residenziali integrati &ldquo;Tutto in Uno&rdquo; (monofase e trifase). Il punto di forza della soluzione &egrave; la <strong>struttura modulare a rack</strong>: l&rsquo;inverter ibrido &egrave; un vero e proprio modulo impilato direttamente sopra i pacchi batteria, eliminando installazioni separate, ingombri a parete e cablaggi esterni complessi.
+            </p>
+            <div class="b2b-notice">
+                <strong>Accesso riservato agli operatori del settore:</strong> per conoscere il marchio rappresentato, ricevere schede tecniche complete, listini B2B e condizioni di fornitura, <strong>contatta prima EcoRappTech</strong>.
+            </div>
+        </section>
+
+        <!-- 3 COLONNE ALLINEATE -->
+        <section class="three-col-grid tre-card-grid">
+
+            <!-- COLONNA 1: ARCHITETTURA RACK & INVERTER MODULARE -->
+            <article class="pillar-card blue-top">
+                <div>
+                    <div class="card-kicker kicker-blue">Modulo 1 • Cuore del Sistema</div>
+                    <h2>Inverter Ibrido Integrato nel Rack</h2>
+                    <p>Non un inverter esterno separato, ma un modulo compatto impilato direttamente nella torre rack con architettura wireless &ldquo;plug-to-stack&rdquo;.</p>
+                    <ul class="spec-list">
+                        <li><strong>Taglie Monofase:</strong> 3–8 kW e 10–12 kW</li>
+                        <li><strong>Taglie Trifase:</strong> 5–15 kW (uscita trifase squilibrata)</li>
+                        <li><strong>Efficienza elevata:</strong> fino al 97,6% e rapporto DC/AC fino al 200%</li>
+                        <li><strong>3 MPPT indipendenti:</strong> ingressi FV fino a 20 A / 25 A</li>
+                        <li><strong>Backup istantaneo:</strong> commutazione on/off-grid in 10 ms e picco 200% per 10 s</li>
+                        <li><strong>Installazione rapida:</strong> avvio guidato in 5 minuti e collegamento fino a 6 unit&agrave; in parallelo</li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- COLONNA 2: BATTERIE IMPILABILI LFP -->
+            <article class="pillar-card green-top">
+                <div>
+                    <div class="card-kicker kicker-green">Modulo 2 • Accumulo Scalabile</div>
+                    <h2>Batterie Impilabili LFP ad Alta Sicurezza</h2>
+                    <p>Moduli batteria Litio-Ferro-Fosfato (LFP) sovrapponibili senza cavi a vista, espandibili anche su impianti gi&agrave; installati grazie all&rsquo;abbinamento misto.</p>
+                    <ul class="spec-list">
+                        <li><strong>Moduli da 5 kWh:</strong> configurazioni scalabili da 5 a 60 kWh</li>
+                        <li><strong>Moduli da 7 kWh:</strong> configurazioni scalabili da 7 a 84 kWh</li>
+                        <li><strong>Sicurezza multilivello:</strong> struttura isolata resistente al fuoco e modulo aerosol integrato</li>
+                        <li><strong>BMS avanzato:</strong> controllo tensione a 5 mV e rilevamento temperatura a 8 punti</li>
+                        <li><strong>Protezione IP66:</strong> funzionamento da &minus;20 &deg;C (con riscaldamento integrato) fino a +50 &deg;C</li>
+                        <li><strong>Design minimalista:</strong> ingombro ridotto (larghezza 710 mm) adatto a interni ed esterni</li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- COLONNA 3: RICARICA EV, BACKUP & GESTIONE SMART -->
+            <article class="pillar-card teal-top">
+                <div>
+                    <div class="card-kicker kicker-teal">Modulo 3 • Ecosistema Completo</div>
+                    <h2>Ricarica EV, Backup &amp; Gestione Smart</h2>
+                    <p>Integrazione nativa tra fotovoltaico, accumulo, wallbox per veicoli elettrici, scatola di backup e app con intelligenza artificiale.</p>
+                    <ul class="spec-list">
+                        <li><strong>Caricabatterie per VE:</strong> 7 kW (monofase) e 11–22 kW (trifase), cavo Tipo 2, RFID, OCPP 1.6J, IP65</li>
+                        <li><strong>Scatola di Backup dedicata:</strong> gestione automatica dei carichi privilegiati in caso di blackout</li>
+                        <li><strong>App iOS / Android &amp; Watch:</strong> monitoraggio flussi in tempo reale e diagnostica remota</li>
+                        <li><strong>Ottimizzazione con IA:</strong> gestione tariffe dinamiche (TOU), VPP e integrazione pompe di calore</li>
+                        <li><strong>Certificazioni complete:</strong> CEI 0-21, IEC 62109, EN 50549 per connessione alla rete</li>
+                    </ul>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- SEZIONE INFERIORE: IMMAGINE A SINISTRA + PULSANTE RICHIEDI CONTATTI A DESTRA -->
+        <section class="bottom-feature-box">
+            <div class="rack-image-wrap">
+                <img src="sistema-rack-all-in-one.jpg" alt="Sistema modulare all-in-one a rack con inverter integrato e batterie LFP">
+            </div>
+
+            <div class="contact-cta-panel">
+                <span class="pill-badge" style="align-self: flex-start; margin-bottom: 0;">RIVENDITORI &amp; INSTALLATORI AUTORIZZATI</span>
+                <h3>Vuoi proporre questo sistema a rack ai tuoi clienti?</h3>
+                <p>
+                    Riduci i tempi di posa in cantiere grazie all&rsquo;architettura modulare <strong>plug-to-stack</strong> con inverter integrato nella colonna batteria. Contatta direttamente il team <strong>EcoRappTech</strong> per ricevere la documentazione tecnica completa, il listino riservato B2B e il supporto alla configurazione degli impianti.
+                </p>
+                <div class="highlights-row">
+                    <span class="highlight-chip">Inverter nel Rack (No unit&agrave; esterna)</span>
+                    <span class="highlight-chip">Monofase &amp; Trifase</span>
+                    <span class="highlight-chip">Da 5 kWh fino a 84 kWh</span>
+                    <span class="highlight-chip">Wallbox EV 7–22 kW</span>
+                </div>
+                <div class="cta-actions">
+                    <a href="contatti.html" class="btn-primary-b2b">Richiedi Listino e Contatti B2B &rarr;</a>
+                    <a href="index.html" class="btn-secondary-back">&larr; Torna ai Servizi</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER FULL-WIDTH -->
+    <footer style="width: 100%; background: #1F3C88; color: #94a3b8; text-align: center; padding: 25px 4%; margin-top: 60px; font-size: 0.9rem; border-top: 1px solid rgba(255,255,255,0.1);">
+        <p>https://ecorapptech-cloud.github.io &nbsp;|&nbsp; &copy; 2026 EcoRappTech - Tutti i diritti riservati</p>
+    </footer>
+
+    <style>
+        @media (max-width: 1100px) {
+            .tre-card-grid {
+                grid-template-columns: 1fr !important;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .hero-cer,
+            .bottom-feature-box {
+                grid-template-columns: 1fr !important;
+            }
+        }
+
+        @media (max-width: 600px) {
+            html, body {
+                max-width: 100% !important;
+                overflow-x: hidden !important;
+            }
+
+            header {
+                padding: 10px 8px !important;
+                gap: 6px !important;
+            }
+
+            header a, header button {
+                padding: 6px 8px !important;
+                font-size: 0.78rem !important;
+                white-space: nowrap !important;
+            }
+
+            main {
+                padding: 12px 8px !important;
+            }
+
+            main > section,
+            main > div,
+            main div[style*="grid-template-columns"],
+            main section[style*="grid-template-columns"] {
+                grid-template-columns: 1fr !important;
+                gap: 14px !important;
+                margin-bottom: 20px !important;
+                padding: 20px 14px !important;
+            }
+
+            h1 {
+                font-size: 1.45rem !important;
+            }
+
+            h1, h2, h3, p, span, div, li {
+                max-width: 100% !important;
+                overflow-wrap: break-word !important;
+            }
+
+            img {
+                max-width: 100% !important;
+                width: 100% !important;
+                height: auto !important;
+            }
+
+            .brand-logo {
+                width: auto !important;
+                max-height: 30px !important;
+            }
+
+            .btn-primary-b2b,
+            .btn-secondary-back {
+                width: 100% !important;
+                text-align: center !important;
+            }
+        }
+    </style>
+
+</body>
+</html>

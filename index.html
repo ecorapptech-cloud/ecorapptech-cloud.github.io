@@ -2,110 +2,66 @@
 <html lang="it">
 <head>
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-322QEBR33S"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-322QEBR33S');
-</script>
+
 
 <!-- =========================
 Meta Base
 ========================= -->
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-<title>
-EcoRappTech | Transizione Energetica, Fotovoltaico,Termico, CER, ESCo, Energia e Impianti
-</title>
-
-<meta name="description"
-content="EcoRappTech offre soluzioni integrate per la transizione energetica: consulenza tecnica e commerciale, studio di ingegneria, impianti fotovoltaici e termici, Comunità Energetiche Rinnovabili (CER), ESCo, sicurezza energetica, Energy Management, diagnosi energetiche, monitoraggio, forniture energia e gas, stazioni di ricarica elettriche, accesso a bandi e incentivi, servizi per privati, imprese, Pubbliche Amministrazioni e Terzo Settore.">
-
+<title>EcoRappTech | Transizione Energetica, Fotovoltaico, Termico, CER, ESCo, Energia e Impianti</title>
+<meta name="description" content="EcoRappTech offre soluzioni integrate per la transizione energetica: consulenza tecnica e commerciale, studio di ingegneria, impianti fotovoltaici e termici, Comunità Energetiche Rinnovabili (CER), ESCo, sicurezza energetica, Energy Management, diagnosi energetiche, monitoraggio, forniture energia e gas, stazioni di ricarica elettriche, accesso a bandi e incentivi, servizi per privati, imprese, Pubbliche Amministrazioni e Terzo Settore.">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
-
 <meta name="author" content="EcoRappTech">
-
 <meta name="generator" content="EcoRappTech">
-
 <meta name="language" content="it">
-
 <meta name="rating" content="general">
-
 <meta name="distribution" content="global">
-
 <meta name="theme-color" content="#2c56a3">
-
 <meta name="color-scheme" content="light">
-
 <link rel="canonical" href="https://ecorapptech-cloud.github.io/">
+
+<!-- =========================
+Apple
+========================= -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="EcoRappTech">
+<link rel="apple-touch-icon" href="favicon.png">
+
+<!-- =========================
+Microsoft
+========================= -->
+<meta name="msapplication-TileColor" content="#2c56a3">
+<meta name="msapplication-TileImage" content="favicon.png">
 
 <!-- =========================
 Open Graph
 ========================= -->
-
 <meta property="og:type" content="website">
-
 <meta property="og:site_name" content="EcoRappTech">
-
 <meta property="og:title" content="EcoRappTech | Soluzioni integrate per la transizione energetica">
-
 <meta property="og:description" content="Consulenza, sviluppo e gestione di progetti energetici. Energia, fotovoltaico, impianti termici, Comunità Energetiche, sicurezza energetica, ESCo, Energy Management, stazioni di ricarica elettriche e servizi specialistici.">
-
 <meta property="og:url" content="https://ecorapptech-cloud.github.io/">
-
 <meta property="og:image" content="https://ecorapptech-cloud.github.io/logo-ecorapptech.png">
-
 <meta property="og:image:alt" content="Logo EcoRappTech">
-
 <meta property="og:locale" content="it_IT">
 
 <!-- =========================
 Twitter / X
 ========================= -->
-
 <meta name="twitter:card" content="summary_large_image">
-
 <meta name="twitter:title" content="EcoRappTech | Soluzioni integrate per la transizione energetica">
-
 <meta name="twitter:description" content="Consulenza tecnica, sviluppo e gestione di progetti energetici.">
-
 <meta name="twitter:image" content="https://ecorapptech-cloud.github.io/logo-ecorapptech.png">
-
-<!-- =========================
-Apple
-========================= -->
-
-<meta name="apple-mobile-web-app-capable" content="yes">
-
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-
-<meta name="apple-mobile-web-app-title" content="EcoRappTech">
-
-<!-- =========================
-Microsoft
-========================= -->
-
-<meta name="msapplication-TileColor" content="#2c56a3">
-
-<meta name="msapplication-TileImage" content="favicon.png">
 
 <!-- =========================
 Icone
 ========================= -->
-
 <link rel="icon" type="image/png" href="favicon.png">
-
 <link rel="apple-touch-icon" href="favicon.png">
 
 <style>
-
-/* =====================
-COLORI
-===================== */
 :root{
  --primary:#4a90e2;
  --secondary:#1f3c88;
@@ -124,584 +80,1254 @@ body{
  line-height:1.6;
 }
 
-/* =====================
-HEADER
-===================== */
-header{
- background:linear-gradient(135deg,var(--primary),var(--secondary));
- color:#fff;
- padding:50px 20px;
+/* HERO CONTAINER & BANNER ACCOPPIATI SENZA SPAZI */
+.hero-container{
+ width: 100%;
+ max-width: 100%;
+ margin:  0;
+ padding: 0;
+ text-align: center;
 }
 
-.header-inner{
- max-width:1400px;
- margin:auto;
- display:flex;
- align-items:center;
- gap:30px;
+.hero-container img{
+ width: 100%;
+ height: auto;
+ border-top-left-radius: 16px;
+ border-top-right-radius: 16px;
+ border-bottom-left-radius: 0;
+ border-bottom-right-radius: 0;
+ box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+ display: block;
 }
 
-.logo img{max-width:170px;}
-
-.header-text{
- flex:1;
- text-align:center;
+.sub-hero-container{
+ width: 100%;
+ max-width: 100%;
+ margin: 0 auto 15px auto;
+ padding: 0 10px;
+ text-align: center;
 }
 
-/* =====================
-NAV + MOBILE MENU
-===================== */
-
-.menu-toggle{
- display:none;
- position:absolute;
- right:15px;
- top:15px;
- background:#fff;
- border:none;
- font-size:22px;
- padding:8px 14px;
- border-radius:6px;
- cursor:pointer;
+.sub-hero-container img{
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+  border-bottom-left-radius: 16px;
+  border-bottom-right-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+  display: block;
 }
 
-nav{
- background:#fff;
- padding:12px 0;
- text-align:center;
- box-shadow:0 2px 6px rgba(0,0,0,0.08);
- position:sticky;
- top:0;
- z-index:10;
+.card-singola{
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  text-align: center;
 }
 
-nav a{
- margin:0 18px;
- text-decoration:none;
- color:var(--primary);
- font-weight:600;
+.card-singola a{
+  display: block;
+  width: 100%;
 }
 
-/* =====================
-LAYOUT MIGLIORATO
-===================== */
-
-.main-layout{
- max-width:1500px;
- margin:40px auto;
- padding:0 10px;
- display:grid;
- grid-template-columns:1.25fr 420px;
- gap:25px;
+.card-singola img{
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
-.content{
- display:flex;
- flex-direction:column;
- gap:35px;
- margin-left:0;
+/* SEZIONE INTRO - BANNER A TUTTA LARGHEZZA */
+.section-servizi-intro {
+width: 100%;
+max-width: 100%;
+height: 285px;
+margin: 15px 0;
+padding: 0;
+overflow: hidden;
+text-align: center;
 }
 
-.sidebar{
- display:flex;
- flex-direction:column;
- gap:25px;
- margin-left:-10px;
+.section-servizi-intro .intro-content {
+width: 100%;
+height: 100%;
+overflow: hidden;
 }
 
-.card{
- background:var(--card);
- border-radius:14px;
- padding:30px;
- box-shadow:0 8px 25px rgba(0,0,0,0.08);
+.section-servizi-intro img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+object-position: center center;
+display: block;
+border-radius: 0;
+box-shadow: none;
 }
 
-.sidebar .card{
- border-left:4px solid var(--primary);
+
+/* BANNER FINALE DI CONTATTO E VALORI */
+.footer-banner {
+    background: linear-gradient(135deg, #12234f, #0d1b3e);
+    color: #fff;
+    padding: 30px 30px 20px 30px;
+    margin-top: 0px;
+    border-top: 4px solid #10b981;
 }
 
-.card h2,.card h3{
- margin-top:0;
- color:var(--secondary);
+.footer-banner-inner {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
 }
 
-ul{padding-left:18px;}
-ul li{margin-bottom:10px;}
-
-footer{
- background:var(--secondary);
- color:#fff;
- text-align:center;
- padding:25px 15px;
- margin-top:40px;
- font-size:0.9rem;
+/* ==========================================
+   IL BLOCCO DEL LOGO A SINISTRA (ECCO DOV'È)
+   ================================---------- */
+.footer-row-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
 }
 
-/* =====================
-MOBILE
-===================== */
-
-@media(max-width:992px){
-
-.menu-toggle{
- display:block;
+.footer-logo-small {
+    flex: 1; /* Si espande occupando tutto lo spazio orizzontale disponibile fino a destra */
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #00a86b;
+    padding: 8px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 168, 107, 0.4);
 }
 
-nav{
- display:none;
- flex-direction:column;
+.footer-logo-small img {
+  width: auto;
+  height: 42px; /* Regola questa altezza se vuoi renderlo leggermente più grande o più piccolo */
+  transform: scaleX(1.02); /* Allunga leggermente in orizzontale dell'1-2% per la massima nitidezza */
+  object-fit: contain;
+  border: none;
+  background: none;
+  display: block;
+}
+/* ========================================== */
+
+.footer-main-info {
+    flex: 1;
 }
 
-nav.active{
- display:flex;
+.footer-main-info h3 {
+    font-size: 1.4rem;
+    margin: 0 0 4px 0;
+    font-weight: 700;
 }
 
-nav a{
- display:block;
- margin:12px 0;
+.footer-main-info p.highlight-text {
+    font-size: 0.9rem;
+    margin: 0 0 10px 0;
+    color: #ffffff;
+    font-weight: 500;
 }
 
-.header-inner{
- flex-direction:column;
- text-align:center;
- gap:15px;
+.footer-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
 }
 
-.logo img{max-width:120px;}
-
-.main-layout{
- grid-template-columns:1fr!important;
- margin:20px auto;
- padding:0 12px;
- gap:20px;
+.footer-feature-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 4px 10px;
+    border-radius: 12px;
+    color: #f3f4f6;
 }
 
-.card{padding:18px;}
-
-}
-/* =====================
-MOBILE MENU AVANZATO
-===================== */
-
-/* hamburger già presente — miglioriamo comportamento */
-.menu-toggle{
- z-index:20;
+/* Pulsante in alto a destra */
+.footer-top-cta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
+    flex-shrink: 0;
 }
 
-/* SOLO MOBILE */
-@media(max-width:768px){
-
-  #mainMenu{
-    position:absolute;
-    top:80px;
-    right:15px;
-    width:230px;
-    background:#ffffff;
-    box-shadow:0 6px 18px rgba(0,0,0,0.18);
-    border-radius:10px;
-    padding:10px;
-    display:none;
-    flex-direction:column;
-    text-align:left;
-  }
-
-  #mainMenu a{
-    padding:12px;
-    border-bottom:1px solid #eee;
-    margin:0;
-  }
-
-  #mainMenu a:last-child{
-    border-bottom:none;
-  }
-
-  #mainMenu.active{
-    display:flex;
-  }
-
+.btn-contact-footer {
+    background: #10b981;
+    color: #fff;
+    padding: 8px 18px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.85rem;
+    box-shadow: 0 4px 12px rgba(16,185,129,0.3);
+    transition: background 0.2s, transform 0.2s;
+    display: inline-block;
 }
 
-img{
- max-width:100%;
- height:auto;
+.btn-contact-footer:hover {
+    background: #0e9f6e;
+    transform: translateY(-2px);
 }
 
+.footer-cta-subtext {
+    font-size: 0.72rem;
+    color: #cbd5e1;
+}
+
+/* Riga 2: Menu centrato e spostato in alto */
+.footer-row-middle {
+    display: flex;
+    justify-content: center;
+    padding-top: 0px;
+}
+
+.footer-nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.footer-nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.88rem;
+    transition: color 0.2s;
+}
+
+.footer-nav-links a:hover {
+    color: #10b981;
+}
+
+/* FOOTER BOTTOM LEGALE, MENU E SOCIAL */
+footer {
+    background: #12234f;
+    color: #fff;
+    padding: 25px 20px;
+    font-size: 0.85rem;
+}
+
+.footer-bottom {
+    max-width: 1450px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-bottom-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.footer-bottom-links a {
+    color: #ccc;
+    text-decoration: none;
+    margin-right: 15px;
+    transition: color 0.2s;
+}
+
+.footer-bottom-links a:hover {
+    color: #fff;
+}
+
+.social-links {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.social-links a {
+    background: var(--primary, #10b981);
+    color: #fff;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: bold;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.social-links a:hover {
+    transform: scale(1.1);
+    background: #0e9f6e;
+}
+
+/* RESPONSIVE MOBILE */
+@media (max-width: 992px) {
+    .footer-row-top {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .footer-top-cta {
+        align-items: center;
+    }
+    .footer-features {
+        justify-content: center;
+    }
+    .footer-bottom-row {
+        flex-direction: column;
+        text-align: center;
+    }
+}
 </style>
 </head>
 
 <body>
 
-<header>
-
-<button class="menu-toggle" onclick="toggleMenu()">☰</button>
-<div class="header-inner">
-    <div class="logo">
-      <img src="logo-ecorapptech.png" alt="EcoRappTech Logo">
-    </div>
-    <div class="header-text">
-
-  <h1>EcoRappTech</h1>
-
-  <p class="header-description">
-    Soluzioni integrate per la transizione energetica
-  </p>
-
-  <p class="header-services">
-    Consulenza, Sviluppo e Gestione di Progetti Energetici
-  </p>
-
-  <p class="header-target">
-    Servizi per Privati · Imprese · Terzo Settore · Pubblica Amministrazione
-  </p>
-</div> <!-- chiude header-text -->
-
-</div> <!-- ✅ chiude header-inner -->
-
-</header>
-
-<nav id="mainMenu" class="menu-desktop">
-  <a href="#about">Chi siamo</a>
-  <a href="#services">Servizi</a>
-  <a href="#energia">Energia & Impianti</a>
-  <a href="#cer">Comunità Energetiche</a>
-  <a href="#monitoraggio">Monitoraggio & AI</a>
-  <a href="#new">NEW</a>
-  <a href="#services-special">Servizi Specialistici</a>
-  <a href="#crm">Area Clienti</a>
-  <a href="#contact">Contatti</a>
-</nav>
-
-<div class="main-layout">
-
-  <!-- SINISTRA: INDEX ORIGINALE -->
-  <main class="content" id="home">
-  <div class="card" id="about">
-    <h2>Chi siamo</h2>
-    <p>
-      EcoRappTech è una realtà indipendente che integra competenze tecniche,
-      commerciali e amministrative per accompagnare lo sviluppo di progetti
-      sostenibili e iniziative legate all’energia e all’organizzazione aziendale.
-    </p>
-    <p>
-      Lavoriamo come partner operativo, supportando l’analisi, la pianificazione
-      e l’attuazione di soluzioni concrete, favorendo la collaborazione tra
-      soggetti pubblici, privati e del terzo settore.
-    </p>
-  </div>
-   <div class="card" id="services">
-  <h2>Servizi</h2>
-
-  <h3>Consulenze Tecniche e Amministrative</h3>
-  <p>
-    Supportiamo privati, aziende ed enti del terzo settore nella gestione tecnica
-    e amministrativa delle attività, affiancando i clienti
-    nell’organizzazione dei processi, nella documentazione e nel coordinamento operativo.
-  </p>
-
-  <h3>Consulenze e Sviluppo Commerciale</h3>
-  <p>
-    Affianchiamo imprese e professionisti nello sviluppo commerciale,
-    nella ricerca di opportunità di mercato, nel consolidamento dei rapporti
-    con clienti e partner e nella definizione di strategie di crescita sostenibili.
-  </p>
-
-  <h3>Agenzia di Rappresentanza Aziendale</h3>
-  <p>
-    Operiamo come agenzia di rappresentanza per aziende e realtà imprenditoriali,
-    facilitando il contatto con nuovi clienti, la promozione di prodotti e servizi
-    e il presidio commerciale sul territorio.
-  </p>
-
-  <h3>Comunità Energetiche Rinnovabili</h3>
-  <p>
-    Forniamo supporto tecnico, organizzativo e operativo per la creazione
-    e l’attivazione di Comunità Energetiche Rinnovabili,
-    accompagnando i soggetti coinvolti in tutte le fasi del progetto.
-  </p>
-
-  <h3>Sistemi Digitali Certificati per Ambienti Critici</h3>
-  <p>
-    Soluzioni digitali proprietarie per la gestione, la protezione e la tracciabilità di dati e processi
-    in contesti ad alta complessità operativa e regolamentata.
-    Le piattaforme sono progettate per garantire elevati standard di sicurezza,
-    continuità operativa, integrità delle informazioni e architetture scalabili,
-    con sistemi avanzati di identificazione, controllo e protezione dei dati.
-  </p>
-
-  <h3>Servizi per Privati, Aziende e Terzo Settore</h3>
-  <p>
-    Offriamo servizi personalizzati rivolti a privati, imprese
-    ed enti del terzo settore, con un approccio flessibile
-    e orientato alle esigenze specifiche di ogni realtà.
-  </p>
+<!-- HERO BANNER PRINCIPALE -->
+<div class="hero-container" id="home">
+  <img src="hero-banner.png" alt="EcoRappTech Soluzioni integrate per la transizione energetica">
 </div>
 
-<div class="card" id="contact">
-  <h2>Contatti</h2>
+<section class="section-servizi-intro">
+  <div class="intro-content">
+    <img src="4 banner.jpeg" alt="Un Unico Partner">
+  </div>
+</section>
 
-  <p>
-    EcoRappTech opera come struttura di consulenza e supporto operativo,
-    rivolta a privati, aziende ed enti del terzo settore.
-    Ogni richiesta viene gestita da operatori qualificati,
-    con competenze tecniche, commerciali e amministrative.
-  </p>
 
-  <p>
-    Siamo a disposizione per fornire informazioni, approfondimenti e
-    valutazioni preliminari sui nostri servizi e sulle soluzioni proposte.
-    Le richieste vengono prese in carico e riscontrate in modo puntuale dal nostro team.
-  </p>
+<div class="card-singola">
+  <a href="#energia">
+    <img src="card-energia.jpg.png" alt="Energia & Impianti">
+  </a>
+  </div>
 
-  <!-- INIZIO FORM CORRETTO -->
-  <form id="contact-form" action="https://ecorapptech-crm.ecorapptech.workers.dev" method="POST" enctype="multipart/form-data">
-    <strong>Tipologia richiedente</strong><br>
-    <select name="tipo" required style="width:100%; padding:10px; margin-bottom:15px;">
-      <option value="">Seleziona</option>
-      <option>Privato</option>
-      <option>Azienda</option>
-      <option>Ente pubblico</option>
-      <option>Ente / Struttura del Terzo Settore</option>
-    </select>
 
-    <strong>Nome e Cognome / Ragione Sociale</strong><br>
-    <input type="text" name="nome" required
-      style="width:100%; padding:10px; margin-bottom:15px;">
 
-    <strong>Argomento della richiesta</strong><br>
-    <select name="servizio" required style="width:100%; padding:10px; margin-bottom:15px;">
-      <option value="">Seleziona</option>
-      <option>Consulenze Tecniche e Amministrative</option>
-      <option>Consulenze e Sviluppo Commerciale</option>
-      <option>Comunità Energetiche Rinnovabili</option>
-      <option>Forniture energetiche</option>
-      <option>Impianti e Infrastrutture</option>
-      <option>Monitoraggio Energetico & Dati</option>
-      <option>Servizi Professionali Specialistici</option>
-    </select>
 
-    <strong>Email *</strong><br>
-    <input type="email" name="email" required
-      style="width:100%; padding:10px; margin-bottom:15px;">
+<section id="matrice-operativa-section" class="matrix-hero-wrapper">
 
-    <strong>Telefono</strong><br>
-    <input type="tel" name="telefono"
-      style="width:100%; padding:10px; margin-bottom:15px;">
-
-    <strong>Fascia oraria preferita per il contatto</strong><br>
-    <select name="fascia" style="width:100%; padding:10px; margin-bottom:15px;">
-      <option>Mattina (9:00 – 12:00)</option>
-      <option>Pomeriggio (14:00 – 18:00)</option>
-      <option>Indifferente</option>
-    </select>
-    <strong>Messaggio</strong><br>
-    <textarea name="messaggio" rows="5" required
-      style="width:100%; padding:10px; margin-bottom:20px;"></textarea>
-
-    <div style="margin:20px 0; padding:10px; border:1px solid #ddd; border-radius:6px;">
-      <label style="display:flex; align-items:flex-start; gap:10px; font-size:0.95rem;">
-        <input type="checkbox" name="consenso" value="SI" required style="margin-top:4px;">
-        <span>
-          Dichiaro di aver letto l’informativa privacy e
-          <strong>acconsento al trattamento dei dati personali</strong>
-          ai sensi del Regolamento UE 2016/679 (GDPR).
-        </span>
-      </label>
+    <!-- HEADER SEZIONE -->
+    <div class="matrix-header-box">
+     
+     <h2 class="matrix-main-title" style="font-size: clamp(1.15rem, 1.8vw, 1.62rem); max-width: 1350px; width: 100%; margin-left: auto; margin-right: auto;">PROGETTI, INCENTIVI E RISPARMIO ENERGETICO PER VALORIZZARE LA TUA REALTÀ</h2>
     </div>
 
-    <button type="submit" style="
-      background:#4a90e2;
-      color:#ffffff;
-      border:none;
-      padding:12px 30px;
-      font-size:1rem;
-      border-radius:6px;
-      cursor:pointer;
-    ">
-      Invia richiesta
-    </button>
-
-    <p style="margin-top:15px; font-size:0.9rem; color:#555;">
-      Il conferimento dell’indirizzo email è obbligatorio.
-      La richiesta verrà trasmessa al nostro team e un operatore EcoRappTech
-      vi risponderà nel più breve tempo possibile.
-    </p>
-  </form>
-  <!-- FINE FORM CORRETTO -->
-
-  <!-- GDPR -->
-  <div class="highlight" style="margin-top:30px;">
-    <strong>Privacy e trattamento dei dati (GDPR)</strong><br>
-    I dati forniti saranno trattati nel rispetto del Regolamento UE 2016/679 (GDPR)
-    esclusivamente per la gestione della richiesta.
-    I dati non saranno ceduti a terzi e saranno gestiti con adeguate misure di sicurezza.
-  </div>
+  <!-- TAB SELEZIONE TARGET (LIVELLO 1) -->
+  <div class="matrix-tabs-container">
+  <a href="privati.html" class="matrix-tab-btn tab-privati">
+    <span class="tab-title">🏠 PRIVATI</span>
+    <span class="tab-sub">Visiona i servizi →</span>
+  </a>
+  <a href="aziende-piva.html" class="matrix-tab-btn tab-aziende">
+    <span class="tab-title">🏢 AZIENDE &amp; P.IVA</span>
+    <span class="tab-sub">Visiona i servizi →</span>
+  </a>
+  <a href="terzo-settore.html" class="matrix-tab-btn tab-terzo">
+    <span class="tab-title">🤝 TERZO SETTORE</span>
+    <span class="tab-sub">Visiona i servizi →</span>
+  </a>
+  <a href="pubblica-amministrazione.html" class="matrix-tab-btn tab-pa">
+    <span class="tab-title">🏛️ PUBBLICA AMMINISTRAZIONE</span>
+    <span class="tab-sub">Visiona i servizi →</span>
+  </a>
 </div>
-
-
-
-  </main>
-
-  <!-- DESTRA: PRODOTTI / SOLUZIONI -->
- <aside class="sidebar">
-
-  <div class="card" id="energia">
-    <h3>🔹 ENERGIA & IMPIANTI</h3>
-
-    <strong>Forniture di Energia Elettrica e Gas</strong>
-    <p>
-      Gestiamo forniture energetiche per privati e aziende, incluse:
-    </p>
-    <ul>
-      <li>Volture</li>
-      <li>Nuove attivazioni</li>
-      <li>Pratiche d'uso</li>
-      <li>Forniture di Energia Elettrica e di Gas, siamo in grado di dare le migliori tariffe del mercato</li>
-    </ul>
-
-    <strong>Impianti e Infrastrutture</strong>
-    <ul>
-      <li>Impianti fotovoltaici</li>
-      <li>Wall Box e stazioni di ricarica elettrica</li>
-      <li>Sistemi di accumulo e power bank</li>
-      <li>Impianti termici per riscaldamento e raffrescamento</li>
-    </ul>
-
-    <p>
-      Approccio <strong>chiavi in mano</strong>, dalla consulenza alla realizzazione per Privati - Aziende ed Enti del Terzo Settore.
-    </p>
-  </div>
-<div class="card" id="new">
-
-<h2>NEW — Analisi e Controllo Fatture Energia</h2>
-
-<p>
-Servizio di analisi tecnica e amministrativa delle fatture di energia elettrica
-e gas metano finalizzato alla verifica della correttezza degli importi fatturati
-e all’ottimizzazione dei costi energetici aziendali.
-</p>
-
-<h3>Cosa comprende</h3>
-<ul>
-<li>Analisi dettagliata bollette energia e gas</li>
-<li>Verifica condizioni contrattuali</li>
-<li>Controllo componenti tariffarie e imposte</li>
-<li>Analisi consumi e anomalie</li>
-<li>Supporto contestazioni verso il fornitore</li>
-<li>Report tecnico con azioni correttive</li>
-</ul>
-
-<h3>Obiettivi</h3>
-<ul>
-<li>Riduzione costi energetici</li>
-<li>Recupero importi non dovuti</li>
-<li>Migliore controllo della spesa</li>
-<li>Supporto decisioni contrattuali</li>
-</ul>
-
-</div>
-  <div class="card" id="cer">
-    <h3>🔹 COMUNITÀ ENERGETICHE RINNOVABILI (CER – AUC)</h3>
-
-    <p>
-      Progettiamo e attiviamo <strong>Comunità Energetiche Rinnovabili (C.E.R.)</strong>
-      e <strong>Gruppi di Autoconsumo (AUC)</strong>.
-    </p>
-
-    <p>
-      Le CER sono modelli organizzativi basati sulla collaborazione tra cittadini,
-      imprese ed enti che condividono energia rinnovabile prodotta localmente.
-    </p>
-
-    <strong>Forniamo:</strong>
-    <ul>
-      <li>Consulenza tecnica e organizzativa</li>
-      <li>Supporto normativo e amministrativo</li>
-      <li>Piattaforme digitali di gestione</li>
-      <li>Strumenti di monitoraggio dei flussi energetici</li>
-    </ul>
-
-    <p>
-      Seguiamo il progetto in tutte le fasi, dalla progettazione all’operatività, servizi personalizzati per Privati - Aziende ed Enti del Terzo Settore.
-    </p>
-  </div>
-
-  <div class="card" id="monitoraggio">
-    <h3>🔹 MONITORAGGIO ENERGETICO & DATI</h3>
-
-    <strong>Ambiti</strong>
-    <ul>
-      <li>Energia elettrica</li>
-      <li>Gas</li>
-      <li>Acqua</li>
-    </ul>
-
-    <strong>Tecnologie</strong>
-    <ul>
-      <li>Datalogger</li>
-      <li>Analizzatori di rete</li>
-      <li>Modem e gateway di telelettura</li>
-      <li>Moduli LoRa</li>
-      <li>Sistemi hardware e software per acquisizione dati</li>
-    </ul>
-
-    <p>
-      Soluzioni scalabili per Aziende ed Enti del Terzo Settore e Comunità Energetiche.
-    </p>
-  </div>
-
-  <div class="card" id="services-special">
-    <h3>🔹 SERVIZI PROFESSIONALI SPECIALISTICI</h3>
-
-    <strong>Energy Management</strong>
-    <ul>
-      <li>EGE (Esperti in Gestione dell’Energia) in outsourcing</li>
-      <li>Diagnosi energetiche conformi al D.Lgs. 102/14</li>
-      <li>Titoli di Efficienza Energetica (TEE)</li>
-    </ul>
-
-    <strong>Adempimenti e Certificazioni</strong>
-    <ul>
-      <li>Energivori e Gasivori</li>
-      <li>Sistemi di gestione ISO 50001</li>
-      <li>Reportistica e bilanci di sostenibilità</li>
-    </ul>
-
-   
-
-    <p>
-      Servizi personalizzati per Aziende ed Enti del Terzo Settore e Comunità Energetiche.
-    </p>
-     </div>
   
-  <div class="card" id="crm">
-<h2>Area Clienti</h2>
 
-<p>
-Accesso dedicato ai clienti EcoRappTech per la gestione delle richieste,
-monitoraggio pratiche e servizi attivi.
-</p>
+    <!-- GRIGLIA CARDS OPERATIVE (LIVELLO 2 & 3) -->
+    <div id="matrixCardsGrid" class="matrix-cards-grid">
+      <!-- Popolato dinamicamente via JavaScript -->
+    </div>
 
-<p>
-L’area clienti è accessibile su invito e credenziali dedicate.
-</p>
+  </div>
+</section>
 
-</div>
+<!-- STILI CSS DEDICATI PER MATRICE E SFONDO PANORAMICO -->
+<style>
 
+  /* Stili Specifici per Profilo Privati */
+ .matrix-tab-btn.tab-privati {
+    background: #10B981;
+    border: 2.5px solid #059669;
+    color: #ffffff;
+  }
+  .matrix-tab-btn.tab-privati:hover {
+    background: #059669;
+    border-color: #047857;
+    color: #ffffff;
+    transform: translateY(-2px);
+  }
+  .matrix-tab-btn.tab-privati.active {
+    background: #059669;
+    border-color: #047857;
+    color: #ffffff;
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.45);
+    transform: translateY(-2px);
+  }
+  .matrix-tab-btn.tab-privati.active,
+  .matrix-tab-btn.tab-privati:hover {
+    background: #059669;
+    border-color: #047857;
+    color: #ffffff;
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.45);
+    transform: translateY(-2px);
+  }
+
+  .matrix-tab-btn.tab-aziende {
+    background: #2563EB;
+    border: 2.5px solid #1D4ED8;
+    color: #ffffff;
+  }
+  .matrix-tab-btn.tab-aziende.active,
+  .matrix-tab-btn.tab-aziende:hover {
+    background: #1D4ED8;
+    border-color: #1E40AF;
+    color: #ffffff;
+    box-shadow: 0 6px 20px rgba(37, 99, 235, 0.45);
+    transform: translateY(-2px);
+  }
+
+  .matrix-tab-btn.tab-terzo {
+    background: #F59E0B;
+    border: 2.5px solid #D97706;
+    color: #1E293B;
+  }
+  .matrix-tab-btn.tab-terzo.active,
+  .matrix-tab-btn.tab-terzo:hover {
+    background: #D97706;
+    border-color: #B45309;
+    color: #ffffff;
+    box-shadow: 0 6px 20px rgba(245, 158, 11, 0.45);
+    transform: translateY(-2px);
+  }
+
+  .matrix-tab-btn.tab-pa {
+    background: #8B5CF6;
+    border: 2.5px solid #7C3AED;
+    color: #ffffff;
+  }
+  .matrix-tab-btn.tab-pa.active,
+  .matrix-tab-btn.tab-pa:hover {
+    background: #7C3AED;
+    border-color: #6D28D9;
+    color: #ffffff;
+    box-shadow: 0 6px 20px rgba(139, 92, 246, 0.45);
+    transform: translateY(-2px);
+  }
+
+  .matrix-hero-wrapper {
+    width: 100%;
+    padding: 80px 4%;
+    background-color: #0f172a; /* Fallback colore scuro in caricamento */
+    background-image: 
+      linear-gradient(rgba(15, 23, 42, 0.20), rgba(15, 23, 42, 0.35)),
+      url('sfondo-matrice-operativa-ecorapptech.jpg');
+    background-size: cover;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    border-top: 4px solid #00A86B;
+    border-bottom: 4px solid #1F3C88;
+    margin-top: 0;
+    margin-bottom: 0;
+    box-sizing: border-box;
+  }
+
+  .matrix-inner-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+
+  .matrix-header-box {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  .matrix-badge-tag {
+    background: #00A86B;
+    color: #ffffff;
+    font-size: 0.85rem;
+    font-weight: 800;
+    padding: 6px 20px;
+    border-radius: 50px;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  }
+
+  .matrix-main-title {
+    color: #ffffff;
+    font-size: 2.4rem;
+    margin-top: 16px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
+  }
+
+  .matrix-sub-title {
+    color: #f1f5f9;
+    font-size: 1.4rem;
+    margin-top: 8px;
+    font-weight: 500;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.8);
+  }
+
+  /* Tab Target (Livello 1) */
+  .matrix-tabs-container {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+    width: 100%;
+  }
+
+  .matrix-tab-btn {
+  background: rgba(255, 255, 255, 0.95);
+  border: 2.5px solid rgba(255, 255, 255, 0.85);
+  border-radius: 14px;
+  padding: 16px 28px;
+  min-width: 240px;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  color: #1e293b;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.28);
+}
+
+.matrix-tab-btn,
+.matrix-tab-btn span,
+.matrix-tab-btn:hover,
+.matrix-tab-btn:focus,
+.matrix-tab-btn:active {
+  text-decoration: none;
+}
+
+.matrix-tab-btn .tab-title {
+    font-size: 1.05rem;
+    font-weight: 900;
+    letter-spacing: 0.02em;
+    line-height: 1.2;
+  }
+
+  .matrix-tab-btn .tab-sub {
+    font-size: 0.8rem;
+    font-weight: 700;
+    opacity: 0.92;
+    line-height: 1.2;
+  }
+
+  .matrix-tab-btn:hover {
+    transform: translateY(-2px);
+  }
+
+  .matrix-tab-btn.active {
+    transform: translateY(-2px);
+  }
+
+  .matrix-section-subtitle {
+    color: #ffffff;
+    font-size: 1.35rem;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 35px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
+  }
+
+  /* Griglia Cards (Livello 2) */
+  .matrix-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 6px;
+    max-width: 100%;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+ /* --- CARD COMPATTE + SCHEDA RAPIDA (OPZIONE 2) --- */
+    .matrix-card-item {
+      background: rgba(255, 255, 255, 0.92);
+      border-radius: 1px;
+      border-top: 5px solid #1F3C88;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, background 0.22s ease;
+      padding: 2px;
+      backdrop-filter: blur(6px);
+    }
+
+    .matrix-card-item.border-green {
+      border-top-color: #00A86B;
+    }
+
+    .matrix-card-item:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 34px rgba(0, 0, 0, 0.35);
+      background: #ffffff;
+    }
+
+    .matrix-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .matrix-card-badge {
+      background: rgba(31, 60, 136, 0.09);
+      color: #1F3C88;
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .matrix-card-item.border-green .matrix-card-badge {
+      background: rgba(0, 168, 107, 0.12);
+      color: #008253;
+    }
+
+    .matrix-card-title-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    .matrix-card-title {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: #1F3C88;
+      line-height: 1.25;
+      margin: 0;
+    }
+
+    .matrix-card-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5px;
+      max-width: 62%;
+      padding-top: 12px;
+      margin: auto auto 0 auto;
+    }
+
+    .matrix-btn-preview {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      background: #f1f5f9;
+      color: #1e293b;
+      border: 1px solid #cbd5e1;
+      font-weight: 700;
+      font-size: 0.60rem;
+      line-height: 1.15;
+      white-space: nowrap;
+      padding: 3px 5px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .matrix-btn-preview:hover {
+      background: #e2e8f0;
+      border-color: #94a3b8;
+    }
+
+    .matrix-btn-preview.matrix-btn-preview-solo {
+      width: 100%;
+      font-size: 0.85rem;
+      padding: 9px 14px;
+      background: #00A86B;
+      color: #ffffff;
+      border-color: #00A86B;
+    }
+
+    .matrix-btn-preview.matrix-btn-preview-solo:hover {
+      background: #008253;
+      border-color: #008253;
+    }
+
+    @media (max-width: 600px) {
+      .matrix-btn-preview.matrix-btn-preview-solo {
+        font-size: 0.78rem;
+        padding: 8px 10px;
+      }
+    }
+
+    .matrix-cta-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      background: #1F3C88;
+      color: #ffffff;
+      border: 1px solid #1F3C88;
+      font-weight: 700;
+      font-size: 0.60rem;
+      line-height: 1.15;
+      white-space: nowrap;
+      text-decoration: none;
+      padding: 3px 5px;
+      border-radius: 8px;
+      transition: all 0.2s ease;
+    }
+
+    .matrix-cta-link:hover {
+      background: #162c66;
+      border-color: #162c66;
+    }
+
+    .matrix-card-item.border-green .matrix-cta-link {
+      background: #00A86B;
+      border-color: #00A86B;
+    }
+
+    .matrix-card-item.border-green .matrix-cta-link:hover {
+      background: #008253;
+      border-color: #008253;
+    }
+
+    /* --- PANNELLO LATERALE SCHEDA RAPIDA (DRAWER) --- */
+    .matrix-drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.45);
+      backdrop-filter: blur(2px);
+      z-index: 9990;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+
+    .matrix-drawer-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .matrix-drawer {
+      position: fixed;
+      top: 0;
+      right: -440px;
+      width: 100%;
+      max-width: 420px;
+      height: 100vh;
+      background: #ffffff;
+      box-shadow: -12px 0 36px rgba(0, 0, 0, 0.25);
+      z-index: 9995;
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: right 0.28s ease;
+      overflow-y: auto;
+      box-sizing: border-box;
+    }
+
+    .matrix-drawer.open {
+      right: 0;
+    }
+
+    .matrix-drawer-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+    }
+
+    .matrix-drawer-label {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: #64748b;
+    }
+
+    .matrix-drawer-close {
+      background: #f1f5f9;
+      border: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      font-size: 1.2rem;
+      color: #334155;
+      cursor: pointer;
+    }
+
+    .matrix-drawer-close:hover {
+      background: #e2e8f0;
+    }
+
+    .matrix-tag-badge {
+      background: #f1f5f9;
+      color: #0f172a;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 6px;
+      border: 1px solid #cbd5e1;
+    }
+
+    .matrix-drawer-cta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      background: #00A86B;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.98rem;
+      text-decoration: none;
+      padding: 14px 18px;
+      border-radius: 12px;
+      margin-top: 24px;
+      box-sizing: border-box;
+      transition: background 0.2s ease;
+    }
+
+    .matrix-drawer-cta:hover {
+      background: #008253;
+    }
+
+    .drawer-projects-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.drawer-project-card {
+  border: 1px solid #cbd5e1;
+  border-left: 4px solid #00A86B;
+  border-radius: 10px;
+  padding: 12px 14px;
+  background: #f8fafc;
+}
+
+.drawer-project-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.drawer-project-title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 800;
+  color: #1F3C88;
+}
+
+.drawer-project-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #008253;
+  background: #dcfce7;
+  padding: 2px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.drawer-project-desc {
+  margin: 0 0 10px 0;
+  font-size: 0.88rem;
+  color: #475569;
+  line-height: 1.45;
+}
+
+.drawer-project-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #00A86B;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 7px 12px;
+  border-radius: 8px;
+}
+
+.drawer-project-btn:hover {
+  background: #008253;
+}
+
+  @media (max-width: 600px) {
+    .matrix-cards-grid {
+     grid-template-columns: repeat(2, minmax(0, 1fr));
+     gap: 3px;
+    }
+
+    .matrix-card-actions {
+      max-width: 100%;
+      padding-top: 8px;
+    }
+
+    .matrix-btn-preview,
+    .matrix-cta-link {
+      font-size: 0.55rem;
+      padding: 3px 4px;
+    }
+
+    .section-servizi-intro {
+      height: auto;
+      min-height: 0;
+      margin: 0;
+      overflow: hidden;
+      line-height: 0;
+    }
+
+    .section-servizi-intro .intro-content {
+      height: auto;
+      overflow: hidden;
+    }
+
+    .section-servizi-intro img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      margin-top: -17%;
+      margin-bottom: -17%;
+    }
+  }
+
+</style>
+    <!-- PANNELLO LATERALE SCHEDA RAPIDA -->
+<div id="matrixDrawerBackdrop" class="matrix-drawer-backdrop" onclick="closeMatrixDrawer()"></div>
+<aside id="matrixDrawer" class="matrix-drawer" aria-hidden="true">
+  <div>
+    <div class="matrix-drawer-header">
+      <span class="matrix-drawer-label">Scheda Rapida</span>
+      <button type="button" class="matrix-drawer-close" onclick="closeMatrixDrawer()" aria-label="Chiudi">&times;</button>
+    </div>
+    <div style="margin-bottom: 12px;">
+      <span id="drawerBadge" class="matrix-card-badge"></span>
+    </div>
+    <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 16px;">
+      <span id="drawerIcon" style="font-size: 1.9rem;"></span>
+      <h3 id="drawerTitle" style="font-size: 1.35rem; font-weight: 800; color: #1F3C88; margin: 0; line-height: 1.25;"></h3>
+    </div>
+    <p id="drawerDesc" style="font-size: 0.96rem; color: #475569; line-height: 1.6; margin-bottom: 20px;"></p>
+    <div id="drawerTags" style="display: flex; flex-wrap: wrap; gap: 8px;"></div>
+    <div id="drawerProjects" class="drawer-projects-list" style="display: none;"></div>
+  </div>
+  <div id="drawerFooterCta">
+
+    <a id="drawerLink" href="#" class="matrix-drawer-cta">
+      <span id="drawerCtaText">Vai alla Cartella</span>
+      <span>&rarr;</span>
+    </a>
+  </div>
 </aside>
 
+<!-- SCRIPT DINAMICO E GESTIONE TAB MATRICE -->
+<script>
+  const matrixDataStore = {
+    homeAll: [
+      { border: 'blue', icon: '🏠', pillar: 'Superfici & Rendita', title: 'Metti a Rendita il tuo Patrimonio', badgeText: 'Valorizzazione', desc: 'Valutazione della superficie, del tetto o degli spazi per generare rendita.', link: 'rendita-patrimonio.html' },
+      { border: 'green', icon: '📋', pillar: 'Assistenza Tecnica & Finanza', title: 'Bandi Energetici e Incentivi', badgeText: 'Burocrazia 0', desc: 'Pratiche & Detrazioni, Bandi e Incentivi: impostazione tecnico-economica, bandi energetici e finanza agevolata.', link: 'bandi-energetici-incentivi.html'},
+      { border: 'green', icon: '⚡', pillar: 'Energia Condivisa · Sostenibilità · Territorio', title: 'Aderisci alla C.E.R.', badgeText: 'C.E.R. & A.U.C.', link: 'comunita-energetiche-cer.html', ctaText: 'Apri Scheda Completa', desc: 'Aderisci alla C.E.R.<br>per benefici economici, ambientali e sociali.<br><br><div style="text-align: center;"><strong>Adesione aperta a tutti</strong><br>A chi produce energia rinnovabile<br>A tutti i consumatori di energia</div><br>Partecipa ai tuoi benefici economici ed alimenti e incrementi il Fondo sociale per la pubblica utilità.' },
+      { border: 'green', icon: '💶', pillar: 'Agevolazioni & Competenze', title: 'Formazione', badgeText: 'Corsi Energy & AI', desc: '<strong>Energy Management</strong><br>Progettazione e conduzione di percorsi su energy management, efficienza energetica e sistemi di gestione dell\'energia per Imprese, Enti di Formazione e Professionisti.<br><br><strong>Formazione AI</strong><br>Percorsi su misura, documentati e aggiornati, conformi all\'Articolo 4 dell\'AI Act Reg. (UE) 2024/1689.', link: 'formazione.html' },
+      { border: 'blue', icon: '⚡', pillar: 'Ingegneria & ESCo', title: 'Energy Management & ESCo', badgeText: 'Audit, ESCo & Sicurezza', link: 'energy-esco-sicurezza.html', ctaText: 'Apri Scheda Completa', desc: '<strong>Energy Management data-driven</strong><br>Monitoraggio consumi, diagnosi e audit energetici, KPI/EnPI, contratti luce/gas/PPA, monitoraggio industriale AI e pianificazione investimenti.<br><br><strong>Attività ESCo</strong><br>Diagnosi, audit, individuazione interventi, monitoraggio risultati e supporto alla realizzazione dei progetti.<br><br><strong>Sicurezza Energetica</strong><br>Analisi consumi, valutazione rischi, rinnovabili, accumulo, monitoraggio in tempo reale e pianificazione strategica.' },
+      { border: 'blue', icon: '🔋', pillar: 'Distribuzione & Ricarica EV', title: 'Accumulatori, Inverter & Ricarica EV', badgeText: 'Rivenditori & Installatori', desc: 'Forniture e soluzioni dedicate per rivenditori e installatori.', link: 'accumulatori-inverter-ricarica-ev.html' },
+      { border: 'green', icon: '🔌', pillar: 'Infrastrutture & Spazi', title: 'Aree Ricarica EV & Superfici', badgeText: 'Rendita Spazi', desc: 'Valorizzazione di aree e superfici per infrastrutture di ricarica EV.', link: 'aree-ricarica-ev-superfici.html' },
+      { border: 'blue', icon: '🚀', pillar: 'Sviluppo & Finanza', title: 'Sviluppa Progetti & Investitori', badgeText: 'Capitali & Rete', desc: 'Trasformazione di idee e iniziative energetiche in progetti strutturati.', link: 'sviluppo-progetti-partnership.html' },
+      { border: 'green', icon: '🏆', pillar: 'Casi Studio & Innovazione', title: 'Progetti Innovativi Realizzati', badgeText: 'Attivi & In Arrivo', desc: 'Vetrina di realizzazioni concrete e casi applicativi.', link: 'sistema-circolare-integrato.html', hideCardCta: true },
+      { border: 'blue', icon: '🤝', pillar: 'Sinergie', title: 'Partnership & Rete Operativa', badgeText: 'Filiera Integrata', desc: 'Riservato a:<br><br><strong>Ambito 01 · Accordi Strutturali</strong><br>Partner Tecnologici, Industriali & Finanziari<br><br><strong>Ambito 02 · Presidio & Sviluppo</strong><br>Collaboratori, Consulenti & Rete Territoriale<br><br><strong>Ambito 03 · Esecuzione & Cantiere</strong><br>Installatori & Imprese Esecutrici', link: 'partnership-rete-operativa.html' }
+    ],
+    privati: [
+      { border: 'blue', icon: '⚡', pillar: 'A. Hardware & Forniture', title: 'Risparmia & Efficienta', badgeText: 'Soluzioni Casa', desc: 'Abbattimento costi bolletta, volture immediate, forniture trasparenti luce/gas e installazione impianti fotovoltaici, accumuli, termico e colonnine EV.', tags: ['Volture/Gas', 'Fotovoltaico', 'Batterie Accumulo', 'Pompe di Calore'], ctaText: 'Visualizza Soluzioni Casa', link: 'servizi.html#privati-risparmio' },
+      { border: 'green', icon: '🌱', pillar: 'B.Condivisione & Reti', title: 'Aderisci a una C.E.R.', badgeText: 'CER & AUC', desc: 'Partecipazione a Comunità Energetiche Rinnovabili (CER/AUC) come prosumer o consumatore per azzerare gli sprechi energetici.', tags: ['Autoconsumo Local', 'Incentivi GSE', 'Zero Investimento'], ctaText: 'Verifica Requisiti CER', link: 'servizi.html#cer-privati' },
+      { border: 'blue', icon: '🏡', pillar: 'C. Superfici & Capitali', title: 'Metti a Rendita il Tetto', badgeText: 'Valorizzazione', desc: 'Valutazione della superficie del tuo tetto o abitazione per l’installazione e lo sfruttamento di impianti solari ad alta resa.', tags: ['Tetti Domestici', 'Rendita Garantita', 'Valutazione Gratuita'], ctaText: 'Richiedi Analisi Tetto', link: 'contatti.html?tipo=superfici-privati' },
+      { border: 'green', icon: '📋', pillar: 'D. Assistenza Tecnica', title: 'Pratiche & Detrazioni', badgeText: 'Burocrazia 0', desc: 'Gestione completa delle pratiche burocratiche, connessioni di rete ed accesso ai bonus e alle detrazioni fiscali in vigore.', tags: ['Bonus Fiscali', 'Pratiche Rete', 'Assistenza 100%'], ctaText: 'Richiedi Assistenza Tecnica', link: 'contatti.html?tipo=assistenza-privati' }
+    ],
+    aziende: [
+      { border: 'blue', icon: '🏭', pillar: 'A. Hardware & Forniture', title: 'Risparmio Energetico PMI', badgeText: 'PPA & Impianti', desc: 'Abbattimento bollette industriali, fornitura su misura, impianti fotovoltaici per capannoni, coperture e contratti PPA.', tags: ['Impianti PPA', 'Fotovoltaico PMI', 'Certificati Bianchi'], ctaText: 'Scopri Piano Imprese', link: 'servizi.html#aziende-risparmio' },
+      { border: 'green', icon: '☀️', pillar: 'B. Superfici & Capitali', title: 'Valorizza Coperture & Aree', badgeText: 'Rendita Immobile', desc: 'Trasforma tetti di capannoni, terreni e parcheggi in fonti di reddito o in nodi strategici per Comunità Energetiche aziendali.', tags: ['Affitto Coperture', 'Pensiline EV', 'CER Industriali'], ctaText: 'Proponi la tua Superficie', link: 'contatti.html?tipo=superfici-aziende' },
+      { border: 'blue', icon: '📊', pillar: 'C. Ingegneria & Dati', title: 'Diagnosi & ISO 50001', badgeText: 'D.Lgs 102/14', desc: 'Audit conformi al D.Lgs 102/14, certificazioni ISO 50001, EGE in outsourcing, adempimenti energivori/gasivori e telelettura IoT LoRaWAN.', tags: ['Diagnosi 102/14', 'ISO 50001', 'Modem LoRa', 'TEE'], ctaText: 'Richiedi Diagnosi Aziendale', link: 'servizi.html#diagnosi-aziende' },
+      { border: 'green', icon: '💶', pillar: 'D. Finanza & Bandi', title: 'Fondi PNRR & Bandi PMI', badgeText: 'Transizione 5.0', desc: 'Scouting contributi a fondo perduto, finanza agevolata, risorse PNRR, Transizione 5.0 ed accordi di filiera.', tags: ['PNRR', 'Transizione 5.0', 'Finanza Agevolata'], ctaText: 'Verifica Bandi Aziende', link: 'servizi.html#bandi-aziende' }
+    ],
+    terzo: [
+      { border: 'blue', icon: '🏛️', pillar: 'A. Hardware & Forniture', title: 'Riduzione Costi ETS', badgeText: 'No-Profit', desc: 'Soluzioni su misura per associazioni, ONLUS ed enti del terzo settore per abbattere i costi di gestione delle sedi.', tags: ['Forniture ETS', 'Bassi Costi', 'Impianti Sostenibili'], ctaText: 'Soluzioni Terzo Settore', link: 'servizi.html#terzo-risparmio' },
+      { border: 'green', icon: '🤝', pillar: 'B. Sociale & Territorio', title: 'CER Solidali & Territorio', badgeText: 'Impatto Sociale', desc: 'Sviluppo di Comunità Energetiche Solidali per contrastare la povertà energetica e redistribuire valore sul territorio.', tags: ['CER Solidali', 'Povertà Energetica', 'Impatto Sociale'], ctaText: 'Sviluppa CER Solidale', link: 'servizi.html#cer-solidale' },
+      { border: 'blue', icon: '🎯', pillar: 'C. Finanziamenti', title: 'Bandi & Contributi ETS', badgeText: 'Fondazioni', desc: 'Accompagnamento completo nell’intercettazione e gestione di bandi di fondazioni ed enti dedicati al no-profit.', tags: ['Bandi Fondazioni', 'Fondi ETS', 'Contributi 100%'], ctaText: 'Candidatura Bandi ETS', link: 'contatti.html?tipo=bandi-ets' },
+      { border: 'green', icon: '🌐', pillar: 'D. Partnership', title: 'Accordi & Partnership', badgeText: 'Rete Locale', desc: 'Attivazione di sinergie e modelli di collaborazione integrata per lo sviluppo sostenibile delle comunità locali.', tags: ['Network Territorio', 'Sponsor Tecnico'], ctaText: 'Proponi Partnership', link: 'servizi.html#partnership-ets' }
+    ],
+    pa: [
+      { border: 'blue', icon: '🏛️', pillar: 'A. Patrimonio Pubblico', title: 'Riqualificazione Edifici P.A.', badgeText: 'PPP / EPC', desc: 'Efficientamento di edifici pubblici, scuole e municipi tramite Project Finance (PPP), illuminazione pubblica e contratti EPC.', tags: ['Project Finance', 'EPC', 'Edifici Pubblici'], ctaText: 'Consulta Soluzioni P.A.', link: 'servizi.html#pa-riqualificazione' },
+      { border: 'green', icon: '🗺️', pillar: 'B. Transizione Ecologica', title: 'CER Comunali & Territorio', badgeText: 'Comuni', desc: 'Supporto tecnico-amministrativo ai Comuni per la creazione e la gestione operativa delle Comunità Energetiche locali.', tags: ['CER Comunali', 'Modelli Giuridici', 'GSE'], ctaText: 'Attiva Percorso CER', link: 'servizi.html#cer-comuni' },
+      { border: 'blue', icon: '🇪🇺', pillar: 'C. Risorse Europee', title: 'Fondi PNRR & Bandi P.A.', badgeText: 'PNRR Borghi', desc: 'Affiancamento agli uffici tecnici comunali per intercettare, candidare e rendicontare i fondi del PNRR e bandi regionali.', tags: ['PNRR Borghi', 'Rendicontazione', 'Efficienza P.A.'], ctaText: 'Richiedi Supporto PNRR', link: 'contatti.html?tipo=pa-pnrr' },
+      { border: 'green', icon: '📡', pillar: 'D. Smart City & Dati', title: 'Mobilità & Telelettura', badgeText: 'LoRaWAN', desc: 'Infrastrutture di ricarica per aree pubbliche, mobilità elettrica e telelettura dei consumi tramite modem LoRaWAN.', tags: ['Colonnine EV', 'Telelettura LoRaWAN', 'Smart City'], ctaText: 'Pianifica Smart City', link: 'servizi.html#smart-city' }
+    ]
+  };
 
+  const COMMON_PROJECT_CTA = 'Apri cartella progetto';
+
+  const innovativeProjectsList = [
+    {
+      id: 'sistema-circolare-integrato',
+      title: 'Sistema Circolare Integrato',
+      badge: 'Attivo',
+      summary: 'Modello operativo e architettura di filiera che integra efficienza energetica, recupero di materia/energia, gestione dati e continuità applicativa in un unico ecosistema.',
+      url: 'sistema-circolare-integrato.html'
+    }
+  ];
+
+  function renderInnovativeProjectsDrawer(containerEl) {
+    if (!containerEl) return;
+
+    containerEl.innerHTML = innovativeProjectsList.map((proj) => {
+      const safeUrl = proj.url || 'sistema-circolare-integrato.html';
+      const badgeHtml = proj.badge
+        ? `<span class="drawer-project-badge">${proj.badge}</span>`
+        : '';
+
+      return `
+        <article class="drawer-project-card" data-project-id="${proj.id}">
+          <div class="drawer-project-head">
+            <h4 class="drawer-project-title">${proj.title}</h4>
+            ${badgeHtml}
+          </div>
+          <p class="drawer-project-desc">${proj.summary}</p>
+          <a href="${safeUrl}" class="drawer-project-btn">
+            <span>${COMMON_PROJECT_CTA}</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+      `;
+    }).join('');
+  }
+
+  function renderMatrixCards(targetKey) {
+  const grid = document.getElementById('matrixCardsGrid');
+  const items = matrixDataStore[targetKey];
+  if (!grid || !items) return;
+
+  grid.innerHTML = items.map((item, index) => `
+    <div class="matrix-card-item ${item.border === 'green' ? 'border-green' : ''}">
+          <div>
+            <div class="matrix-card-top">
+              <span class="matrix-card-badge">${item.badgeText}</span>
+            </div>
+            <div class="matrix-card-title-row">
+              <span style="font-size: 1.45rem; line-height: 1;">${item.icon}</span>
+              <h4 class="matrix-card-title">${item.title}</h4>
+            </div>
+          </div>
+
+         <div class="matrix-card-actions" style="${item.title === 'Progetti Innovativi Realizzati' ? 'grid-template-columns: 1fr; max-width: 100%;' : ''}">
+            <button type="button" class="matrix-btn-preview ${item.title === 'Progetti Innovativi Realizzati' ? 'matrix-btn-preview-solo' : ''}" onclick="openMatrixDrawer('${targetKey}', ${index})">
+              <span>Anteprima</span>
+            </button>
+            ${item.title === 'Progetti Innovativi Realizzati' ? '' : `
+            <a href="${item.link || '#'}" class="matrix-cta-link">
+              <span>Visiona i servizi</span>
+              <span style="font-size: 1.05rem;">&rarr;</span>
+            </a>`}
+          </div>
+        </div>
+  `).join('');
+}
+
+function openMatrixDrawer(targetKey, index) {
+  const item = matrixDataStore[targetKey] && matrixDataStore[targetKey][index];
+  const drawer = document.getElementById('matrixDrawer');
+  const backdrop = document.getElementById('matrixDrawerBackdrop');
+  if (!item || !drawer || !backdrop) return;
+
+  const badgeEl = document.getElementById('drawerBadge');
+  const iconEl = document.getElementById('drawerIcon');
+  const titleEl = document.getElementById('drawerTitle');
+  const descEl = document.getElementById('drawerDesc');
+  const tagsEl = document.getElementById('drawerTags');
+  const linkEl = document.getElementById('drawerLink');
+  const ctaTextEl = document.getElementById('drawerCtaText');
+
+  if (badgeEl) badgeEl.textContent = `${item.pillar} · ${item.badgeText}`;
+  if (iconEl) iconEl.textContent = item.icon;
+  if (titleEl) titleEl.textContent = item.title;
+  if (descEl) descEl.innerHTML = item.desc || '';
+
+  if (tagsEl) {
+    const tags = Array.isArray(item.tags) ? item.tags : [];
+    tagsEl.innerHTML = tags.map(t => `<span class="matrix-tag-badge">${t}</span>`).join('');
+  }
+
+  if (linkEl) linkEl.setAttribute('href', item.link || '#');
+  if (ctaTextEl) ctaTextEl.textContent = item.ctaText || 'Vai alla Cartella';
+
+const projectsEl = document.getElementById('drawerProjects');
+const footerCtaEl = document.getElementById('drawerFooterCta');
+const isInnovativeProjects = item.title === 'Progetti Innovativi Realizzati';
+
+if (projectsEl && footerCtaEl && descEl && tagsEl) {
+  if (isInnovativeProjects) {
+    descEl.style.display = 'none';
+    tagsEl.style.display = 'none';
+    footerCtaEl.style.display = 'none';
+    projectsEl.style.display = 'flex';
+    renderInnovativeProjectsDrawer(projectsEl);
+  } else {
+    descEl.style.display = '';
+    tagsEl.style.display = '';
+    footerCtaEl.style.display = '';
+    projectsEl.style.display = 'none';
+    projectsEl.innerHTML = '';
+  }
+}
+
+  drawer.classList.add('open');
+  drawer.setAttribute('aria-hidden', 'false');
+  backdrop.classList.add('open');
+}
+
+function closeMatrixDrawer() {
+  const drawer = document.getElementById('matrixDrawer');
+  const backdrop = document.getElementById('matrixDrawerBackdrop');
+  if (drawer) {
+    drawer.classList.remove('open');
+    drawer.setAttribute('aria-hidden', 'true');
+  }
+  if (backdrop) {
+    backdrop.classList.remove('open');
+  }
+}
+
+function switchMatrixTarget(targetKey, btn) {
+  document.querySelectorAll('.matrix-tab-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  renderMatrixCards(targetKey);
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  renderMatrixCards('homeAll');
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      closeMatrixDrawer();
+    }
+  });
+});
+</script>
+
+<!-- BANNER FINALE DI CONTATTO E VALORI -->
+<div class="footer-banner" id="contatti">
+  <div class="footer-banner-inner">
+
+    <div class="footer-main-info">
+
+      <div class="footer-logo-small">
+        <img src="logo-ecorapptech.png" alt="EcoRappTech">
+      
+
+    
+        <!-- Menu di navigazione inserito nella barra -->
+            <!-- Menu di navigazione snellito a 4 voci -->
+            <div class="footer-nav-links" style="display: flex; justify-content: center; align-items: center; gap: 35px; flex-wrap: wrap; width: 100%;">
+                <a href="index.html" style="font-size: 1.05rem; font-weight: 700;">Home</a>
+                <a href="chi-siamo.html" style="font-size: 1.05rem; font-weight: 700;">Chi siamo</a>
+                <a href="servizi.html" style="font-size: 1.05rem; font-weight: 700;">Servizi & Soluzioni</a>
+                <a href="contatti.html" style="font-size: 1.05rem; font-weight: 700;">Contatti</a>
+            </div>
+       </div>
+     <h3 style="margin: 35px 0 10px 0; font-size: 1.5rem;">
+    Insieme verso un futuro più sostenibile
+    </h3>
+      <p class="highlight-text">
+        Competenze, innovazione e partnership per una transizione energetica concreta.
+      </p>
+
+    </div>
+
+    <div class="footer-features">
+      <div class="footer-feature-item">⚡ Consulenza specializzata</div>
+      <div class="footer-feature-item">👥 Rete di partner qualificati</div>
+      <div class="footer-feature-item">⚙️ Soluzioni su misura per ogni esigenza</div>
+      <div class="footer-feature-item">🌱 Sostenibilità e valore nel tempo</div>
+    </div>
+
+ <!-- Sezione Contattaci / CTA Centrale -->
+<div style="text-align: center; margin: 40px auto; padding: 35px; background: rgba(255, 255, 255, 0.03); border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.1); max-width: 700px;">
+    
+    <!-- Testo principale con staff e partner -->
+    <p style="color: #ffffff; font-size: 1.2rem; margin-bottom: 12px; font-weight: 500;">
+        Il nostro staff e i nostri partner sono a tua completa disposizione.
+    </p>
+
+    <!-- Sottotitolo descrittivo corretto -->
+    <p style="color: rgba(255, 255, 255, 0.85); font-size: 1rem; margin-bottom: 25px; font-weight: 400; line-height: 1.5;">
+        Siamo al tuo fianco per ogni progetto, fornitura, percorso formativo e accesso ai bandi, verso una transizione tecnologica, energetica e sostenibile di successo.
+    </p>
+
+    <!-- Pulsante principale (senza la scritta ripetuta sotto) -->
+    <a href="contatti.html" class="btn-contact-footer" style="display: inline-block; background-color: #00a86b; color: #ffffff; padding: 14px 32px; font-size: 1.1rem; font-weight: 600; border-radius: 8px; text-decoration: none; text-align: center;">Contattaci ora</a>
+    <a>
+    
 </div>
 
 
+<!-- FOOTER COMPLETO SOCIAL -->
 <footer>
-© 2025 EcoRappTech · Tutti i diritti riservati
+  <div class="footer-bottom">
+    
+    <!-- Riga unica per link, social e copyright -->
+    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; width: 100%;">
+      
+      <!-- 1. Link legali -->
+      <div class="footer-bottom-links" style="margin: 0;">
+        <a href="privacy.html">Privacy</a>
+        <a href="cookie.html">Cookie</a>
+        <a href="note-legali.html">Note Legali</a>
+        <a href="accessibilita.html">Accessibilità</a>
+        <a href="sitemap.html">Sitemap</a>
+      </div>
+      
+      <!-- 2. Social Media -->
+      <div class="social-links" style="margin: 0; display: flex; gap: 10px;">
+        <a href="https://facebook.com" target="_blank" title="Facebook">fb</a>
+        <a href="https://instagram.com" target="_blank" title="Instagram">ig</a>
+        <a href="https://tiktok.com" target="_blank" title="TikTok">tk</a>
+        <a href="https://linkedin.com" target="_blank" title="LinkedIn">in</a>
+        <a href="https://youtube.com" target="_blank" title="YouTube">yt</a>
+      </div>
+
+      <!-- 3. Copyright e URL -->
+      <div style="font-size: 0.8rem; opacity: 0.8; margin: 0;">
+        https://ecorapptech-cloud.github.io · © 2026 EcoRappTech - Tutti i diritti riservati
+      </div>
+
+    </div>
+
+  </div>
 </footer>
 
-<script>
-function toggleMenu(){
- document.getElementById("mainMenu").classList.toggle("active");
-}
-</script>
 <!-- ===== TRADUTTORE MULTILINGUA ===== -->
 <div id="google_translate_element" style="position: fixed; bottom: 20px; right: 20px; z-index: 9999; background: #fff; padding: 6px 10px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.2);"></div>
 
@@ -715,9 +1341,9 @@ function googleTranslateElementInit() {
   }, 'google_translate_element');
 }
 </script>
-
 <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
 </body>
 </html>
-
-
+    
+   
